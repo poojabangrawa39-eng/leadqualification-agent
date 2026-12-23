@@ -1,0 +1,1201 @@
+Order_ID,Order_Date,Product,Category,City,Quantity,Unit_Price,Discount,Sales,Profit,Customer_Type,Payment_Method,Rating
+ORD10001,2025-08-12,Face Wash,Beauty,Pune,5,3549.0,10.0,15970.5,4786.24,New,Cash,4.6
+ORD10002,2025-08-06,Jacket,Clothing,Bengaluru,6,1690.8,0.0,10144.8,4167.25,Returning,Cash,4.0
+ORD10003,2025-03-22,Running Shoes,Sports,Delhi,5,6089.33,0.0,30446.65,7982.28,Returning,UPI,5.0
+ORD10004,2025-10-17,Sunscreen,Beauty,Bengaluru,5,2757.57,10.0,12409.06,4943.5,New,Cash,5.0
+ORD10005,2025-09-10,Keyboard,Electronics,Ahmedabad,4,11236.28,20.0,35956.1,15456.94,Returning,Net Banking,
+ORD10006,2025-10-02,Water Bottle,Sports,Delhi,2,197.44,15.0,335.65,95.81,Returning,Credit Card,3.8
+ORD10007,2025-06-20,Moisturizer,Beauty,Mumbai,2,1846.88,10.0,3324.38,777.0,New,UPI,4.4
+ORD10008,2025-11-22,Shampoo,Beauty,Kolkata,6,3070.74,10.0,16582.0,2787.95,New,Credit Card,3.9
+ORD10009,2025-05-23,Mouse,Electronics,Bengaluru,1,2507.64,10.0,2256.88,432.56,Returning,Credit Card,5.0
+ORD10010,2025-10-22,T-Shirt,Clothing,Kolkata,1,2825.47,10.0,2542.92,424.95,Returning,Net Banking,4.1
+ORD10011,2025-03-16,Jacket,Clothing,Bengaluru,3,7924.16,10.0,21395.23,4261.44,Returning,Debit Card,3.7
+ORD10012,2025-04-01,Yoga Mat,Sports,Kolkata,6,4031.02,15.0,20558.2,4480.27,Returning,Cash,3.6
+ORD10013,2025-07-12,Cookware Set,Home,Bengaluru,5,7438.04,10.0,33471.18,14950.06,Returning,Net Banking,3.0
+ORD10014,2025-07-22,Shampoo,Beauty,Jaipur,5,10699.56,20.0,42798.24,10416.5,Returning,Cash,4.4
+ORD10015,2025-09-30,Jeans,Clothing,Chennai,4,7290.3,10.0,26245.08,10766.81,Returning,Cash,3.3
+ORD10016,2025-04-19,Mouse,Electronics,Pune,1,8380.21,0.0,8380.21,3608.85,New,Net Banking,4.9
+ORD10017,2025-11-15,Pillow,Home,Jaipur,3,4481.21,0.0,13443.63,5355.73,Returning,Cash,3.0
+ORD10018,2025-05-01,Keyboard,Electronics,Pune,1,2042.9,10.0,1838.61,327.85,New,Credit Card,4.1
+ORD10019,2025-07-14,Moisturizer,Beauty,Pune,6,3948.92,10.0,21324.17,4361.43,New,Cash,4.9
+ORD10020,2025-12-07,Desk,Home,Jaipur,6,11576.75,10.0,62514.45,8558.55,Returning,Credit Card,2.3
+ORD10021,2025-07-16,Moisturizer,Beauty,Ahmedabad,2,7518.46,15.0,12781.38,1622.44,Returning,Credit Card,5.0
+ORD10022,2025-09-06,Sneakers,Clothing,Delhi,3,3438.51,5.0,9799.75,1521.08,New,Cash,3.7
+ORD10023,2025-11-28,Yoga Mat,Sports,Mumbai,3,5493.35,15.0,14008.04,5689.15,Returning,Credit Card,4.1
+ORD10024,2025-12-22,Water Bottle,Sports,Pune,7,10050.83,15.0,59802.44,9576.39,Returning,UPI,4.5
+ORD10025,2025-07-02,Moisturizer,Beauty,Chennai,4,8071.06,10.0,29055.82,5033.91,New,Net Banking,4.6
+ORD10026,2025-06-02,Mouse,Electronics,Kolkata,6,6793.74,10.0,36686.2,5963.04,Returning,Debit Card,4.2
+ORD10027,2025-03-13,T-Shirt,Clothing,Chennai,4,10639.18,0.0,42556.72,17020.29,,Cash,4.8
+ORD10028,2025-07-16,Keyboard,Electronics,Delhi,5,8118.41,10.0,36532.84,15031.75,New,Net Banking,4.4
+ORD10029,2025-12-02,Monitor,Electronics,Chennai,4,7766.35,15.0,26405.59,3832.59,New,Cash,5.0
+ORD10030,2025-06-27,Moisturizer,Beauty,Chennai,2,2398.75,20.0,3838.0,1506.94,Returning,Cash,4.4
+ORD10031,2025-05-08,Face Wash,Beauty,Pune,7,1410.71,10.0,8887.47,2918.24,New,Cash,5.0
+ORD10032,2025-02-09,Football,Sports,Bengaluru,5,11586.93,5.0,55037.92,16485.23,New,Credit Card,4.7
+ORD10033,2025-05-23,T-Shirt,Clothing,Jaipur,6,7246.47,15.0,36957.0,15112.97,Returning,Net Banking,2.6
+ORD10034,2025-03-28,Jeans,Clothing,Chennai,7,5075.85,15.0,30201.31,13384.94,Returning,Cash,5.0
+ORD10035,2025-12-23,Jacket,Clothing,Ahmedabad,2,7129.9,5.0,13546.81,1652.04,Returning,UPI,3.5
+ORD10036,2025-07-12,Mouse,Electronics,Pune,1,882.47,20.0,705.98,113.45,Returning,UPI,5.0
+ORD10037,2025-02-20,Monitor,Electronics,Bengaluru,5,9892.21,0.0,49461.05,7366.16,Returning,Net Banking,4.0
+ORD10038,2025-01-25,Pillow,Home,Pune,3,2717.25,0.0,8151.75,2902.79,Returning,Net Banking,4.8
+ORD10039,2025-11-07,Webcam,Electronics,Jaipur,4,9683.87,0.0,38735.48,14617.47,Returning,Net Banking,3.4
+ORD10040,2025-12-06,Lamp,Home,Bengaluru,2,6482.38,0.0,12964.76,4012.13,Returning,UPI,4.5
+ORD10041,2025-10-06,Jeans,Clothing,Kolkata,3,3427.38,20.0,8225.71,2471.04,Returning,Net Banking,3.8
+ORD10042,2025-02-15,Face Wash,Beauty,Ahmedabad,3,507.99,10.0,1371.57,614.67,Returning,Net Banking,5.0
+ORD10043,2025-02-05,Face Wash,Beauty,Ahmedabad,3,9817.63,5.0,27980.25,5395.89,Returning,Cash,4.4
+ORD10044,2025-03-14,Jeans,Clothing,Pune,6,2241.05,10.0,12101.67,1465.51,Returning,Debit Card,4.7
+ORD10045,2025-10-02,Sunscreen,Beauty,Ahmedabad,5,763.89,5.0,3628.48,999.76,Returning,Debit Card,2.3
+ORD10046,2025-10-07,Perfume,Beauty,Bengaluru,4,9107.15,5.0,34607.17,11139.17,New,Debit Card,3.9
+ORD10047,2025-11-02,Sneakers,Clothing,Kolkata,1,4298.01,0.0,4298.01,1377.05,Returning,UPI,4.3
+ORD10048,2025-02-05,Sneakers,Clothing,Bengaluru,4,4763.61,15.0,16196.27,6774.81,Returning,Debit Card,4.2
+ORD10049,2025-02-25,Shampoo,Beauty,Ahmedabad,2,3077.75,0.0,6155.5,2229.32,Returning,Credit Card,4.8
+ORD10050,2025-11-25,Headphones,Electronics,Kolkata,3,10331.26,15.0,26344.71,7489.7,New,Credit Card,3.7
+ORD10051,2025-12-05,Webcam,Electronics,Jaipur,3,3673.35,0.0,11020.05,3388.56,New,UPI,4.0
+ORD10052,2025-09-22,Webcam,Electronics,Jaipur,1,2640.78,15.0,2244.66,606.37,New,Debit Card,4.9
+ORD10053,2025-02-08,Face Wash,Beauty,Pune,3,3814.61,20.0,9155.06,1554.61,Returning,UPI,2.2
+ORD10054,2025-01-26,Desk,Home,Bengaluru,2,2557.32,0.0,5114.64,1921.42,Returning,Net Banking,4.5
+ORD10055,2025-01-21,Perfume,Beauty,Kolkata,6,3914.21,0.0,23485.26,10353.97,New,Net Banking,3.7
+ORD10056,2025-09-10,Sunscreen,Beauty,Pune,7,1132.79,20.0,6343.62,2774.61,Returning,Net Banking,3.3
+ORD10057,2025-11-05,Hoodie,Clothing,Bengaluru,1,2028.58,10.0,1825.72,740.74,New,Credit Card,4.3
+ORD10058,2025-08-19,Cookware Set,Home,Ahmedabad,5,5092.08,10.0,22914.36,5997.62,New,UPI,5.0
+ORD10059,2025-04-06,Mouse,Electronics,Mumbai,5,10571.68,0.0,52858.4,9688.89,Returning,Debit Card,4.8
+ORD10060,2025-10-04,Headphones,Electronics,Pune,3,828.9,5.0,2362.36,371.73,Returning,Cash,3.9
+ORD10061,2025-01-22,Chair,Home,Bengaluru,4,2670.2,10.0,9612.72,2311.02,Returning,UPI,4.7
+ORD10062,2025-10-30,Chair,Home,Pune,6,10913.9,20.0,52386.72,16604.64,Returning,Net Banking,4.7
+ORD10063,2025-11-22,Desk,Home,Ahmedabad,3,10696.67,5.0,30485.51,12164.03,Returning,Debit Card,3.9
+ORD10064,2025-09-20,Sunscreen,Beauty,Ahmedabad,1,8201.49,15.0,6971.27,2213.6,New,Net Banking,3.4
+ORD10065,2025-11-17,Desk,Home,Bengaluru,3,2999.61,15.0,7649.01,2602.98,Returning,UPI,3.5
+ORD10066,2025-08-02,Lamp,Home,Pune,2,5124.76,0.0,10249.52,1669.56,Returning,Debit Card,4.7
+ORD10067,2025-06-20,Chair,Home,Bengaluru,3,2652.97,5.0,7560.96,2188.01,New,Debit Card,4.0
+ORD10068,2025-04-28,Sneakers,Clothing,Delhi,2,1673.77,0.0,3347.54,1256.52,Returning,UPI,3.2
+ORD10069,2025-12-03,Headphones,Electronics,Pune,2,4652.98,10.0,8375.36,2970.7,Returning,Cash,2.7
+ORD10070,2025-09-12,Jeans,Clothing,Delhi,7,6973.49,10.0,43932.99,17791.32,Returning,Net Banking,4.7
+ORD10071,2025-03-11,Webcam,Electronics,Delhi,1,4415.2,10.0,3973.68,583.6,Returning,Debit Card,3.6
+ORD10072,2025-12-16,T-Shirt,Clothing,Jaipur,5,7388.27,0.0,36941.35,16009.86,Returning,Credit Card,4.3
+ORD10073,2025-01-22,Football,Sports,Bengaluru,6,3660.62,15.0,18669.16,8321.98,New,Cash,5.0
+ORD10074,2025-08-03,Keyboard,Electronics,Jaipur,5,4248.33,10.0,19117.48,7448.43,Returning,Credit Card,3.0
+ORD10075,2025-03-11,Headphones,Electronics,Kolkata,7,9519.48,10.0,59972.72,10939.72,Returning,Credit Card,4.0
+ORD10076,2025-08-31,Jacket,Clothing,,1,10558.03,10.0,9502.23,2634.55,New,Cash,3.9
+ORD10077,2025-05-31,Jacket,Clothing,Mumbai,3,3966.1,0.0,11898.3,2896.9,New,Debit Card,4.3
+ORD10078,2025-06-09,Lamp,Home,Chennai,2,6922.46,15.0,11768.18,3906.43,Returning,Credit Card,5.0
+ORD10079,2025-09-03,Lamp,Home,Bengaluru,5,3446.22,5.0,16369.54,6995.3,New,Debit Card,2.9
+ORD10080,2025-10-03,Face Wash,Beauty,Kolkata,5,782.02,5.0,3714.6,622.08,,Net Banking,4.5
+ORD10081,2025-05-19,Pillow,Home,Kolkata,7,8893.61,0.0,62255.27,24072.55,Returning,Debit Card,4.8
+ORD10082,2025-12-31,Hoodie,Clothing,Jaipur,3,2176.39,10.0,5876.25,2580.21,New,UPI,3.9
+ORD10083,2025-07-01,Face Wash,Beauty,Delhi,2,5194.69,10.0,9350.44,2440.54,Returning,Net Banking,3.9
+ORD10084,2025-02-28,Keyboard,Electronics,Bengaluru,7,5921.49,5.0,39377.91,16637.74,New,Cash,4.3
+ORD10085,2025-01-03,Keyboard,Electronics,Ahmedabad,5,2335.99,20.0,9343.96,3909.5,Returning,Credit Card,4.3
+ORD10086,2025-03-15,Keyboard,Electronics,Delhi,6,1270.48,20.0,6098.3,1133.53,Returning,Net Banking,
+ORD10087,2025-09-10,Moisturizer,Beauty,Jaipur,4,4273.95,0.0,17095.8,4919.64,New,Net Banking,4.4
+ORD10088,2025-07-16,T-Shirt,Clothing,Ahmedabad,4,11434.59,15.0,38877.61,14396.46,Returning,Net Banking,3.2
+ORD10089,2025-05-04,Mouse,Electronics,,3,7439.36,5.0,21202.18,7101.74,Returning,Credit Card,4.8
+ORD10090,2025-06-25,Chair,Home,Delhi,6,4669.71,25.0,21013.7,4399.23,Returning,Net Banking,4.9
+ORD10091,2025-11-02,Keyboard,Electronics,Pune,2,611.09,0.0,1222.18,523.22,Returning,Net Banking,4.1
+ORD10092,2025-07-28,Moisturizer,Beauty,Kolkata,7,7263.24,5.0,48300.55,19878.64,Returning,Net Banking,2.8
+ORD10093,2025-01-22,Hoodie,Clothing,Delhi,2,1243.25,10.0,2237.85,551.93,Returning,Debit Card,3.9
+ORD10094,2025-01-18,Sneakers,Clothing,Mumbai,4,6579.15,5.0,25000.77,6242.68,New,Credit Card,4.2
+ORD10095,2025-06-25,Jacket,Clothing,Pune,3,9060.61,15.0,23104.56,2982.51,Returning,Credit Card,3.1
+ORD10096,2025-05-28,Chair,Home,Kolkata,5,5169.49,10.0,23262.7,7592.91,New,Net Banking,3.7
+ORD10097,2025-11-07,Hoodie,Clothing,Mumbai,5,3698.03,0.0,18490.15,7923.48,Returning,Debit Card,2.9
+ORD10098,2025-08-01,Webcam,Electronics,Pune,7,711.5,10.0,4482.45,1221.97,New,Net Banking,4.5
+ORD10099,2025-10-04,Headphones,Electronics,Mumbai,6,443.62,20.0,2129.38,509.66,Returning,Debit Card,4.1
+ORD10100,2025-08-02,Water Bottle,Sports,Chennai,2,5245.81,15.0,8917.88,3602.21,Returning,Debit Card,2.7
+ORD10101,2025-05-07,Running Shoes,Sports,Delhi,2,10617.64,10.0,19111.75,5113.45,New,UPI,4.3
+ORD10102,2025-08-28,Face Wash,Beauty,Delhi,7,3042.14,5.0,20230.23,7783.31,Returning,Debit Card,4.0
+ORD10103,2025-08-15,Sneakers,Clothing,Delhi,4,6952.56,0.0,27810.24,4762.2,Returning,Debit Card,4.4
+ORD10104,2025-09-20,Yoga Mat,Sports,Ahmedabad,1,8259.02,20.0,6607.22,1152.28,Returning,UPI,3.7
+ORD10105,2025-03-11,Face Wash,Beauty,Ahmedabad,6,870.83,15.0,4441.23,1368.89,Returning,UPI,3.4
+ORD10106,2025-08-23,Face Wash,Beauty,Bengaluru,5,1964.24,10.0,8839.08,1157.7,New,Debit Card,3.4
+ORD10107,2025-04-15,Jacket,Clothing,Delhi,1,4075.63,20.0,3260.5,413.02,Returning,Credit Card,3.6
+ORD10108,2025-10-16,Sneakers,Clothing,Chennai,6,8090.6,0.0,48543.6,19774.1,New,Cash,4.0
+ORD10109,2025-10-19,Mouse,Electronics,Pune,5,5352.57,15.0,22748.42,7476.37,New,Debit Card,4.1
+ORD10110,2025-08-17,Yoga Mat,Sports,Chennai,5,8850.21,0.0,44251.05,11146.57,Returning,Debit Card,3.8
+ORD10111,2025-12-12,T-Shirt,Clothing,Mumbai,7,10431.03,0.0,73017.21,30813.52,Returning,UPI,3.7
+ORD10112,2025-07-16,Webcam,Electronics,Ahmedabad,4,9136.71,10.0,32892.16,10647.97,New,Debit Card,3.7
+ORD10113,2025-01-10,Hoodie,Clothing,Chennai,4,11908.13,5.0,45250.89,16462.87,New,Debit Card,5.0
+ORD10114,2025-08-10,Pillow,Home,Delhi,5,9089.18,20.0,36356.72,4938.09,Returning,Debit Card,3.4
+ORD10115,2025-10-11,Headphones,Electronics,Kolkata,2,10248.32,5.0,19471.81,6117.59,New,Credit Card,3.6
+ORD10116,2025-02-06,Water Bottle,Sports,Mumbai,2,10013.54,20.0,16021.66,3177.39,New,UPI,5.0
+ORD10117,2025-02-08,Shampoo,Beauty,Mumbai,6,8803.65,15.0,44898.61,14474.74,New,Net Banking,4.3
+ORD10118,2025-04-10,Sunscreen,Beauty,Mumbai,2,9651.35,15.0,16407.3,6669.6,New,Net Banking,2.9
+ORD10119,2025-11-05,T-Shirt,Clothing,Kolkata,4,11226.0,,35923.2,5933.08,New,Net Banking,4.7
+ORD10120,2025-07-12,Cookware Set,Home,Mumbai,2,5781.21,10.0,10406.18,4681.35,Returning,Credit Card,3.3
+ORD10121,2025-12-23,Desk,Home,Kolkata,2,7713.7,5.0,14656.03,6324.66,New,Cash,4.7
+ORD10122,2025-11-15,Lamp,Home,Bengaluru,5,6252.04,0.0,31260.2,10308.15,Returning,UPI,3.8
+ORD10123,2025-07-22,Keyboard,Electronics,Chennai,6,10234.79,5.0,58338.3,13028.32,Returning,Net Banking,3.6
+ORD10124,2025-09-05,Jacket,Clothing,Ahmedabad,4,5261.61,20.0,16837.15,5678.12,Returning,UPI,5.0
+ORD10125,2025-05-01,Headphones,Electronics,,1,9863.76,10.0,8877.38,3800.56,Returning,Debit Card,4.5
+ORD10126,2025-02-02,Chair,Home,Ahmedabad,2,9622.35,5.0,18282.46,6309.51,Returning,Net Banking,4.8
+ORD10127,2025-05-26,Jacket,Clothing,Jaipur,2,11548.35,0.0,23096.7,8526.29,Returning,Cash,4.3
+ORD10128,2025-08-05,Webcam,Electronics,Bengaluru,7,3099.71,10.0,19528.17,8752.75,Returning,Net Banking,3.6
+ORD10129,2025-03-08,Headphones,Electronics,Mumbai,3,8558.99,15.0,21825.42,5969.59,Returning,Debit Card,4.5
+ORD10130,2025-03-22,Desk,Home,Kolkata,3,9119.5,5.0,25990.57,10695.3,Returning,UPI,5.0
+ORD10131,2025-01-06,Webcam,Electronics,Kolkata,1,11244.9,15.0,9558.16,3394.35,Returning,UPI,4.1
+ORD10132,2025-09-25,Water Bottle,Sports,Chennai,4,10896.79,10.0,39228.44,9352.35,New,UPI,5.0
+ORD10133,2025-11-25,Cookware Set,Home,Pune,7,6946.28,15.0,41330.37,8708.8,,UPI,4.7
+ORD10134,2025-10-30,T-Shirt,Clothing,Ahmedabad,3,7012.97,5.0,19986.96,7256.46,Returning,Debit Card,4.2
+ORD10135,2025-05-19,Cookware Set,Home,Mumbai,5,2132.4,10.0,9595.8,3275.68,New,UPI,4.2
+ORD10136,2025-08-05,Webcam,Electronics,Delhi,2,11703.31,0.0,23406.62,8625.81,Returning,UPI,4.1
+ORD10137,2025-12-17,Dumbbells,Sports,Pune,2,3171.96,5.0,6026.72,808.95,New,Debit Card,3.0
+ORD10138,2025-08-04,Desk,Home,Bengaluru,6,8738.12,15.0,44564.41,17252.15,New,Cash,3.9
+ORD10139,2025-04-18,Sunscreen,Beauty,Kolkata,1,9580.17,10.0,8622.15,3358.76,,Cash,4.2
+ORD10140,2025-05-04,Mouse,Electronics,Chennai,4,5378.4,0.0,21513.6,6521.6,New,UPI,3.7
+ORD10141,2025-09-23,Chair,Home,Delhi,3,2652.65,20.0,6366.36,2467.15,Returning,Net Banking,4.3
+ORD10142,2025-06-12,Cookware Set,Home,Mumbai,1,2389.18,0.0,2389.18,951.58,New,Debit Card,4.0
+ORD10143,2025-11-02,Water Bottle,Sports,Ahmedabad,4,10299.48,10.0,37078.13,15512.0,Returning,Credit Card,4.6
+ORD10144,2025-11-12,Chair,Home,Pune,7,6202.46,25.0,32562.92,7774.19,Returning,Credit Card,4.5
+ORD10145,2025-01-14,Cookware Set,Home,Delhi,1,1218.12,10.0,1096.31,271.9,Returning,Net Banking,4.1
+ORD10146,2025-09-22,Jeans,Clothing,Ahmedabad,6,8646.68,20.0,41504.06,9771.98,Returning,Debit Card,2.9
+ORD10147,2025-05-16,Sneakers,Clothing,Pune,4,3114.53,10.0,11212.31,2184.28,Returning,Credit Card,5.0
+ORD10148,2025-07-09,Desk,Home,Ahmedabad,6,10535.28,15.0,53729.93,18391.85,Returning,Debit Card,3.9
+ORD10149,2025-04-07,Jacket,Clothing,Ahmedabad,1,3818.43,15.0,3245.67,476.85,Returning,UPI,3.9
+ORD10150,2025-05-15,Headphones,Electronics,Ahmedabad,7,2523.21,15.0,15013.1,3123.36,Returning,UPI,3.7
+ORD10151,2025-05-01,Shampoo,Beauty,Bengaluru,1,1155.57,0.0,1155.57,213.14,Returning,Credit Card,3.6
+ORD10152,2025-01-19,Dumbbells,Sports,Chennai,7,6211.64,15.0,36959.26,7838.41,Returning,Credit Card,5.0
+ORD10153,2025-10-13,Keyboard,Electronics,Ahmedabad,5,5491.24,0.0,27456.2,9107.49,New,Credit Card,5.0
+ORD10154,2025-02-22,Lamp,Home,Mumbai,3,9053.05,25.0,20369.36,7263.7,New,UPI,4.4
+ORD10155,2025-05-18,Webcam,Electronics,Jaipur,1,5655.54,0.0,5655.54,1756.44,Returning,Cash,3.9
+ORD10156,2025-03-12,Face Wash,Beauty,Mumbai,5,4224.22,0.0,21121.1,8828.2,New,UPI,4.5
+ORD10157,2025-02-28,Sneakers,Clothing,Kolkata,1,3250.61,20.0,2600.49,782.95,Returning,Credit Card,4.1
+ORD10158,2025-05-17,Cookware Set,Home,Bengaluru,5,3446.04,0.0,17230.2,7508.29,New,Net Banking,3.8
+ORD10159,2025-12-02,Face Wash,Beauty,Jaipur,6,11145.0,5.0,63526.5,28504.2,Returning,UPI,4.3
+ORD10160,2025-12-11,Sunscreen,Beauty,Bengaluru,2,2106.18,15.0,3580.51,510.6,New,Credit Card,3.6
+ORD10161,2025-05-20,Mouse,Electronics,Delhi,2,11859.89,0.0,23719.78,5278.1,Returning,Debit Card,4.2
+ORD10162,2025-07-04,Dumbbells,Sports,Bengaluru,2,4024.0,0.0,8048.0,2129.42,New,Credit Card,4.2
+ORD10163,2025-12-26,Monitor,Electronics,Bengaluru,2,1197.42,10.0,2155.36,727.3,New,Credit Card,4.5
+ORD10164,2025-03-27,Mouse,Electronics,Kolkata,1,3096.98,0.0,3096.98,810.55,Returning,UPI,3.5
+ORD10165,2025-12-11,Desk,Home,Pune,2,842.21,0.0,1684.42,262.4,Returning,Debit Card,4.6
+ORD10166,2025-02-08,Jacket,Clothing,Pune,5,9511.85,0.0,47559.25,11162.85,Returning,Cash,3.3
+ORD10167,2025-03-24,Perfume,Beauty,Kolkata,3,6223.75,5.0,17737.69,4455.37,Returning,Debit Card,3.5
+ORD10168,2025-05-04,Shampoo,Beauty,Kolkata,6,4143.29,5.0,23616.75,7040.92,New,Net Banking,3.6
+ORD10169,2025-01-14,Jeans,Clothing,Chennai,6,7995.29,0.0,47971.74,16114.67,Returning,Cash,3.1
+ORD10170,2025-10-25,Water Bottle,Sports,Mumbai,6,7623.16,10.0,41165.06,9034.88,Returning,Cash,4.8
+ORD10171,2025-11-09,Hoodie,Clothing,Pune,4,11287.48,10.0,40634.93,5131.23,New,Debit Card,3.2
+ORD10172,2025-05-20,Cookware Set,Home,Mumbai,3,11540.94,0.0,34622.82,10727.19,Returning,Cash,3.4
+ORD10173,2025-11-02,Sneakers,Clothing,Bengaluru,7,8216.1,5.0,54637.06,17515.13,Returning,Debit Card,5.0
+ORD10174,2025-10-09,Dumbbells,Sports,Delhi,2,9841.12,20.0,15745.79,4861.08,Returning,Net Banking,3.5
+ORD10175,2025-10-20,Monitor,Electronics,Pune,4,9540.24,10.0,34344.86,10632.16,Returning,Debit Card,3.8
+ORD10176,2025-10-20,Keyboard,Electronics,Delhi,4,5971.95,10.0,21499.02,2646.4,Returning,Debit Card,3.2
+ORD10177,2025-07-29,Jeans,Clothing,Bengaluru,6,8497.83,10.0,45888.28,9946.89,Returning,UPI,4.7
+ORD10178,2025-02-10,Football,Sports,Chennai,4,1077.37,0.0,4309.48,1428.46,New,Net Banking,4.7
+ORD10179,2025-12-04,Water Bottle,Sports,Ahmedabad,6,9132.55,20.0,43836.24,14352.17,New,Debit Card,4.6
+ORD10180,2025-08-11,Sunscreen,Beauty,Pune,7,11547.72,20.0,64667.23,19906.97,Returning,Cash,4.4
+ORD10181,2025-11-25,Dumbbells,Sports,Jaipur,3,1156.95,20.0,2776.68,1215.87,Returning,Cash,4.1
+ORD10182,2025-12-17,Football,Sports,Delhi,7,10057.97,0.0,70405.79,19419.37,Returning,UPI,3.6
+ORD10183,2025-03-10,Chair,Home,Jaipur,2,11205.81,5.0,21291.04,3880.17,New,Cash,3.3
+ORD10184,2025-05-27,Sneakers,Clothing,Chennai,7,2830.34,0.0,19812.38,4596.72,Returning,Debit Card,5.0
+ORD10185,2025-03-12,Moisturizer,Beauty,Ahmedabad,2,6369.01,5.0,12101.12,4653.14,New,Credit Card,4.6
+ORD10186,2025-01-19,Desk,Home,Bengaluru,6,11145.12,5.0,63527.18,13324.74,New,Credit Card,3.4
+ORD10187,2025-12-19,Jeans,Clothing,Delhi,3,11528.68,10.0,31127.44,6617.03,New,Cash,4.0
+ORD10188,2025-12-04,Keyboard,Electronics,Jaipur,7,1665.41,0.0,11657.87,4236.03,Returning,UPI,3.8
+ORD10189,2025-12-07,Perfume,Beauty,Ahmedabad,1,4285.7,20.0,3428.56,838.12,Returning,Cash,3.1
+ORD10190,2025-11-19,Jeans,Clothing,Mumbai,4,8423.01,0.0,33692.04,8368.66,New,Net Banking,4.1
+ORD10191,2025-08-25,Yoga Mat,Sports,Jaipur,7,2775.47,0.0,19428.29,3358.57,New,UPI,3.7
+ORD10192,2025-07-10,Jeans,Clothing,Delhi,1,3998.53,20.0,3198.82,1295.83,Returning,UPI,3.2
+ORD10193,2025-12-28,Mouse,Electronics,Mumbai,2,426.0,15.0,724.2,279.33,Returning,UPI,2.8
+ORD10194,2025-07-21,Face Wash,Beauty,Kolkata,1,1969.23,5.0,1870.77,541.83,Returning,Cash,2.7
+ORD10195,2025-08-23,Keyboard,Electronics,Ahmedabad,3,6813.6,10.0,18396.72,8010.52,New,Net Banking,3.7
+ORD10196,2025-03-19,Headphones,Electronics,Mumbai,3,7889.12,0.0,23667.36,7404.43,Returning,Net Banking,3.9
+ORD10197,2025-09-30,Desk,Home,Kolkata,5,7839.61,0.0,39198.05,7443.23,Returning,UPI,3.3
+ORD10198,2025-10-27,Running Shoes,Sports,Jaipur,2,9373.57,10.0,16872.43,6764.57,Returning,Debit Card,4.5
+ORD10199,2025-09-05,Webcam,Electronics,Jaipur,2,5071.08,5.0,9635.05,2873.33,New,UPI,3.9
+ORD10200,2025-07-01,Jeans,Clothing,Jaipur,2,3390.86,10.0,6103.55,753.03,Returning,Credit Card,4.5
+ORD10201,2025-03-14,Perfume,Beauty,Ahmedabad,7,334.63,0.0,2342.41,663.01,New,Credit Card,3.9
+ORD10202,2025-01-13,Dumbbells,Sports,Bengaluru,7,2598.56,15.0,15461.43,4415.06,New,Cash,3.4
+ORD10203,2025-08-17,Pillow,Home,Chennai,2,3851.8,15.0,6548.06,1739.15,New,Net Banking,4.1
+ORD10204,2025-09-07,Mouse,Electronics,Jaipur,2,2261.75,0.0,4523.5,1757.92,Returning,Net Banking,3.0
+ORD10205,2025-10-10,Monitor,Electronics,Jaipur,1,388.71,0.0,388.71,156.04,Returning,UPI,4.4
+ORD10206,2025-12-13,Monitor,Electronics,Chennai,7,2015.75,10.0,12699.22,2876.03,Returning,Credit Card,3.3
+ORD10207,2025-07-01,Mouse,Electronics,Jaipur,5,8043.28,15.0,34183.94,10918.25,Returning,Credit Card,4.7
+ORD10208,2025-10-30,Moisturizer,Beauty,Delhi,6,7610.59,15.0,38814.01,13753.0,Returning,Credit Card,3.7
+ORD10209,2025-09-19,Mouse,Electronics,Bengaluru,3,11237.85,15.0,28656.52,12598.57,New,Credit Card,4.9
+ORD10210,2025-04-12,Cookware Set,Home,Bengaluru,5,9608.29,,43237.31,7385.08,Returning,Cash,3.1
+ORD10211,2025-11-05,Perfume,Beauty,Delhi,1,6877.91,0.0,6877.91,3021.68,New,Cash,
+ORD10212,2025-01-20,Cookware Set,Home,Pune,5,1780.04,10.0,8010.18,1622.11,Returning,Net Banking,4.3
+ORD10213,2025-08-07,Headphones,Electronics,Kolkata,5,6834.25,0.0,34171.25,11069.56,New,Cash,4.9
+ORD10214,2025-12-10,Sunscreen,Beauty,Pune,3,879.9,15.0,2243.74,566.39,Returning,Credit Card,5.0
+ORD10215,2025-08-29,Face Wash,Beauty,Pune,5,5255.99,0.0,26279.95,9678.02,Returning,UPI,4.0
+ORD10216,2025-12-09,Shampoo,Beauty,Jaipur,5,4774.56,5.0,22679.16,9042.59,New,Credit Card,5.0
+ORD10217,2025-01-21,Webcam,Electronics,Pune,4,5219.59,10.0,18790.52,5148.26,New,Cash,3.8
+ORD10218,2025-07-14,Headphones,Electronics,Chennai,2,3465.94,10.0,6238.69,1375.3,Returning,Net Banking,4.9
+ORD10219,2025-10-12,Running Shoes,Sports,Kolkata,1,8277.09,10.0,7449.38,2871.64,New,Credit Card,3.2
+ORD10220,2025-08-23,Hoodie,Clothing,Ahmedabad,7,10115.19,10.0,63725.7,19500.16,New,UPI,4.3
+ORD10221,2025-11-18,Hoodie,Clothing,Delhi,2,9256.93,20.0,14811.09,4491.67,New,UPI,2.1
+ORD10222,2025-06-18,Chair,Home,Jaipur,3,7588.86,20.0,18213.26,6897.85,New,UPI,3.1
+ORD10223,2025-09-07,Lamp,Home,Bengaluru,5,6529.39,20.0,26117.56,6882.86,Returning,Cash,4.4
+ORD10224,2025-06-03,Water Bottle,Sports,Delhi,2,518.35,10.0,933.03,374.93,New,Debit Card,3.0
+ORD10225,2025-11-15,Hoodie,Clothing,Bengaluru,3,8716.77,10.0,23535.28,6631.84,Returning,Cash,4.3
+ORD10226,2025-02-13,Football,Sports,Ahmedabad,5,6608.05,10.0,29736.22,12268.2,Returning,UPI,4.7
+ORD10227,2025-04-03,Webcam,Electronics,Mumbai,5,3358.28,10.0,15112.26,4379.09,New,Debit Card,3.6
+ORD10228,2025-02-05,Lamp,Home,Bengaluru,5,4034.93,5.0,19165.92,6653.88,Returning,UPI,3.2
+ORD10229,2025-09-14,Pillow,Home,Kolkata,1,11236.94,10.0,10113.25,3041.65,Returning,Credit Card,3.6
+ORD10230,2025-03-26,Headphones,Electronics,Delhi,4,7548.69,0.0,30194.76,9265.65,New,Cash,3.2
+ORD10231,2025-04-26,Webcam,Electronics,Ahmedabad,4,5789.56,0.0,23158.24,3482.58,New,Credit Card,3.9
+ORD10232,2025-11-02,Sneakers,Clothing,Delhi,5,7507.92,20.0,30031.68,8658.77,New,Cash,4.1
+ORD10233,2025-05-12,Water Bottle,Sports,Chennai,2,5052.85,0.0,10105.7,1817.97,New,Credit Card,3.8
+ORD10234,2025-02-23,Desk,Home,Kolkata,2,5721.66,10.0,10298.99,3867.63,Returning,Debit Card,5.0
+ORD10235,2025-01-08,Yoga Mat,Sports,Delhi,6,3590.16,10.0,19386.86,6471.58,Returning,Debit Card,3.4
+ORD10236,2025-03-24,Face Wash,Beauty,Kolkata,5,5362.26,0.0,26811.3,11400.71,Returning,Credit Card,5.0
+ORD10237,2025-11-30,Jeans,Clothing,Delhi,6,8274.27,20.0,39716.5,12357.92,New,UPI,3.2
+ORD10238,2025-07-20,Shampoo,Beauty,Bengaluru,2,623.31,0.0,1246.62,285.89,New,Debit Card,4.1
+ORD10239,2025-12-30,Headphones,Electronics,Ahmedabad,7,9571.07,20.0,53597.99,9294.15,Returning,Net Banking,4.9
+ORD10240,2025-03-20,Webcam,Electronics,Ahmedabad,2,3503.31,15.0,5955.63,1567.81,Returning,Cash,4.9
+ORD10241,2025-05-09,Moisturizer,Beauty,Chennai,5,8238.33,0.0,41191.65,9835.58,New,Cash,3.7
+ORD10242,2025-03-01,Sunscreen,Beauty,Pune,2,7766.29,0.0,15532.58,6081.03,Returning,Net Banking,4.4
+ORD10243,2025-05-26,Keyboard,Electronics,Bengaluru,7,7883.64,5.0,52426.21,22948.11,Returning,UPI,4.3
+ORD10244,2025-07-25,Desk,Home,Mumbai,3,7356.33,5.0,20965.54,3957.1,Returning,Cash,3.6
+ORD10245,2025-10-22,Desk,Home,Ahmedabad,6,11515.36,0.0,69092.16,27282.93,Returning,Credit Card,
+ORD10246,2025-05-15,Yoga Mat,Sports,Pune,3,6173.88,25.0,13891.23,5833.12,Returning,Cash,5.0
+ORD10247,2025-10-09,Desk,Home,Chennai,6,8827.98,0.0,52967.88,7447.52,New,Net Banking,4.4
+ORD10248,2025-08-17,Sneakers,Clothing,Mumbai,4,8509.57,20.0,27230.62,3595.48,New,Net Banking,4.5
+ORD10249,2025-04-17,Hoodie,Clothing,Kolkata,1,2949.77,0.0,2949.77,727.52,Returning,Debit Card,4.5
+ORD10250,2025-11-29,Jeans,Clothing,Delhi,2,3507.17,25.0,5260.76,1710.01,New,Net Banking,2.8
+ORD10251,2025-06-08,Cookware Set,Home,Kolkata,5,5174.6,0.0,25873.0,4528.58,New,Cash,4.4
+ORD10252,2025-02-25,Water Bottle,Sports,Jaipur,2,3440.72,10.0,6193.3,2368.58,Returning,UPI,3.2
+ORD10253,2025-12-18,Hoodie,Clothing,Jaipur,2,4495.91,10.0,8092.64,2494.97,Returning,Credit Card,3.5
+ORD10254,2025-11-30,Jeans,Clothing,Mumbai,4,4782.88,0.0,19131.52,6355.19,Returning,Net Banking,5.0
+ORD10255,2025-01-19,Webcam,Electronics,Pune,2,7305.8,20.0,11689.28,1739.47,Returning,Net Banking,3.8
+ORD10256,2025-11-26,Sunscreen,Beauty,Kolkata,1,2755.7,5.0,2617.91,383.45,Returning,Net Banking,3.4
+ORD10257,2025-12-12,Face Wash,Beauty,Mumbai,5,9680.86,10.0,43563.87,10246.56,New,Credit Card,4.9
+ORD10258,2025-10-30,Keyboard,Electronics,Jaipur,5,5334.81,10.0,24006.65,9925.69,Returning,Credit Card,3.2
+ORD10259,2025-04-04,Monitor,Electronics,Mumbai,6,8518.99,10.0,46002.55,13381.06,Returning,Net Banking,3.6
+ORD10260,2025-08-19,Lamp,Home,Pune,7,1115.09,0.0,7805.63,2880.6,Returning,UPI,5.0
+ORD10261,2025-07-16,Mouse,Electronics,Bengaluru,1,5719.09,0.0,5719.09,903.49,New,Net Banking,4.0
+ORD10262,2025-08-15,Shampoo,Beauty,Kolkata,3,484.4,0.0,1453.2,587.57,New,Cash,2.8
+ORD10263,2025-08-14,T-Shirt,Clothing,Delhi,2,8159.53,5.0,15503.11,6698.55,Returning,Cash,4.4
+ORD10264,2025-08-22,Mouse,Electronics,Bengaluru,7,4222.96,0.0,29560.72,6430.59,New,Debit Card,3.7
+ORD10265,2025-07-07,Dumbbells,Sports,Kolkata,4,11398.65,20.0,36475.68,10957.86,New,Net Banking,5.0
+ORD10266,2025-09-10,Mouse,Electronics,Chennai,1,3990.87,10.0,3591.78,622.6,Returning,Cash,3.5
+ORD10267,2025-07-12,Jeans,Clothing,Bengaluru,5,6831.1,10.0,30739.95,13075.92,Returning,UPI,4.8
+ORD10268,2025-01-07,Webcam,Electronics,Chennai,1,3200.04,5.0,3040.04,564.37,New,Debit Card,5.0
+ORD10269,2025-01-13,Headphones,Electronics,Delhi,2,7498.33,5.0,14246.83,6235.55,New,Net Banking,3.3
+ORD10270,2025-12-16,Webcam,Electronics,Kolkata,6,5684.45,10.0,30696.03,13528.87,New,UPI,3.8
+ORD10271,2025-11-28,Monitor,Electronics,Jaipur,4,4541.94,5.0,17259.37,5139.25,Returning,Cash,4.3
+ORD10272,2025-08-02,Webcam,Electronics,Jaipur,6,2563.72,5.0,14613.2,5508.79,Returning,Credit Card,3.3
+ORD10273,2025-03-05,Webcam,Electronics,Chennai,4,1471.53,10.0,5297.51,1345.95,New,Debit Card,4.2
+ORD10274,2025-10-13,Lamp,Home,Pune,6,1570.57,10.0,8481.08,3744.23,New,Net Banking,3.8
+ORD10275,2025-02-22,Perfume,Beauty,Bengaluru,4,11988.62,25.0,35965.86,15764.61,New,Debit Card,3.8
+ORD10276,2025-05-18,Jacket,Clothing,Bengaluru,1,5035.88,0.0,5035.88,1057.74,New,UPI,4.0
+ORD10277,2025-05-01,Hoodie,Clothing,Kolkata,1,172.87,10.0,155.58,59.22,New,UPI,4.1
+ORD10278,2025-01-05,Cookware Set,Home,Delhi,6,11442.21,0.0,68653.26,16022.46,Returning,Cash,4.1
+ORD10279,2025-10-22,Football,Sports,Delhi,1,386.76,5.0,367.42,74.41,New,Net Banking,3.5
+ORD10280,2025-07-06,Dumbbells,Sports,Jaipur,3,5110.25,15.0,13031.14,5608.87,New,Credit Card,3.6
+ORD10281,2025-04-26,Headphones,Electronics,Chennai,1,8652.11,0.0,8652.11,1695.65,Returning,Net Banking,3.9
+ORD10282,2025-07-05,Headphones,Electronics,Delhi,3,10988.0,10.0,29667.6,10722.49,Returning,Debit Card,
+ORD10283,2025-01-01,Keyboard,Electronics,Bengaluru,5,8597.7,10.0,38689.65,12436.78,New,UPI,3.6
+ORD10284,2025-06-09,Hoodie,Clothing,Pune,2,5643.97,0.0,11287.94,4756.84,New,Debit Card,4.3
+ORD10285,2025-07-09,Desk,Home,Delhi,4,11697.14,20.0,37430.85,6484.97,New,Net Banking,2.5
+ORD10286,2025-05-04,Jacket,Clothing,Pune,7,615.93,10.0,3880.36,1028.14,New,Credit Card,3.4
+ORD10287,2025-10-31,Keyboard,Electronics,Jaipur,1,11844.67,15.0,10067.97,2853.87,Returning,Net Banking,3.8
+ORD10288,2025-04-02,Jacket,Clothing,Delhi,1,10215.29,10.0,9193.76,1198.65,New,Cash,3.3
+ORD10289,2025-02-20,Pillow,Home,Delhi,2,11157.82,20.0,17852.51,6062.95,Returning,Credit Card,5.0
+ORD10290,2025-07-12,Webcam,Electronics,Chennai,6,3169.05,5.0,18063.59,2818.69,Returning,Cash,4.0
+ORD10291,2025-11-20,Shampoo,Beauty,Bengaluru,3,1838.13,10.0,4962.95,1054.64,New,Debit Card,4.1
+ORD10292,2025-05-17,Monitor,Electronics,Ahmedabad,5,8010.29,15.0,34043.73,4888.19,,UPI,3.6
+ORD10293,2025-01-18,Water Bottle,Sports,Pune,1,6262.93,5.0,5949.78,895.0,New,Net Banking,4.0
+ORD10294,2025-12-21,Mouse,Electronics,Delhi,6,6349.54,5.0,36192.38,4450.22,New,Credit Card,3.0
+ORD10295,2025-06-12,Water Bottle,Sports,Bengaluru,1,11106.74,25.0,8330.06,3386.56,Returning,Debit Card,
+ORD10296,2025-03-05,Dumbbells,Sports,Ahmedabad,5,7497.96,10.0,33740.82,6320.15,New,Cash,3.3
+ORD10297,2025-08-13,Yoga Mat,Sports,Bengaluru,2,3836.11,15.0,6521.39,1203.31,Returning,UPI,
+ORD10298,2025-04-27,Sunscreen,Beauty,Jaipur,7,4890.79,10.0,30811.98,7313.43,Returning,Cash,2.0
+ORD10299,2025-12-09,Face Wash,Beauty,Mumbai,3,1731.93,20.0,4156.63,1487.97,Returning,Credit Card,3.1
+ORD10300,2025-04-18,Lamp,Home,Ahmedabad,2,2428.92,20.0,3886.27,511.05,Returning,Debit Card,5.0
+ORD10301,2025-07-20,Perfume,Beauty,Bengaluru,3,1848.7,10.0,4991.49,1909.45,Returning,Debit Card,4.7
+ORD10302,2025-07-18,Monitor,Electronics,Ahmedabad,1,9751.95,5.0,9264.35,2641.64,Returning,Cash,5.0
+ORD10303,2025-03-30,Chair,Home,Bengaluru,2,8502.75,0.0,17005.5,4725.99,Returning,UPI,5.0
+ORD10304,2025-07-02,Cookware Set,Home,Jaipur,5,6434.59,10.0,28955.66,11483.71,New,UPI,4.5
+ORD10305,2025-02-09,Yoga Mat,Sports,Chennai,3,4586.26,20.0,11007.02,2328.71,New,Debit Card,3.6
+ORD10306,2025-08-23,Jeans,Clothing,Chennai,3,8071.66,10.0,21793.48,9167.95,New,UPI,3.2
+ORD10307,2025-10-04,Sneakers,Clothing,Kolkata,6,9782.93,0.0,58697.58,12988.47,New,Credit Card,4.9
+ORD10308,2025-12-13,Chair,Home,Ahmedabad,1,10592.61,5.0,10062.98,1710.27,Returning,Cash,4.1
+ORD10309,2025-04-29,Sneakers,Clothing,Delhi,3,6632.14,10.0,17906.78,5993.38,New,Net Banking,5.0
+ORD10310,2025-04-15,Webcam,Electronics,Ahmedabad,2,9865.64,20.0,15785.02,3407.85,Returning,Cash,3.7
+ORD10311,2025-07-20,Lamp,Home,Delhi,4,6208.98,0.0,24835.92,9891.27,Returning,Credit Card,5.0
+ORD10312,2025-09-10,T-Shirt,Clothing,Ahmedabad,3,5773.18,10.0,15587.59,2662.93,New,Net Banking,3.9
+ORD10313,2025-12-29,Webcam,Electronics,Delhi,1,10405.37,15.0,8844.56,1201.35,Returning,Debit Card,5.0
+ORD10314,2025-01-10,Jacket,Clothing,Bengaluru,1,4728.53,20.0,3782.82,1511.66,New,UPI,5.0
+ORD10315,2025-03-28,Jacket,Clothing,Chennai,6,4841.57,0.0,29049.42,6439.86,Returning,Cash,3.2
+ORD10316,2025-04-06,Jacket,Clothing,Jaipur,1,3763.2,20.0,3010.56,852.22,Returning,Debit Card,3.6
+ORD10317,2025-04-04,Jacket,Clothing,Jaipur,6,6296.62,10.0,34001.75,9337.06,New,Credit Card,3.2
+ORD10318,2025-06-19,Shampoo,Beauty,Chennai,7,6606.47,15.0,39308.5,8524.38,Returning,Cash,3.0
+ORD10319,2025-11-15,Jacket,Clothing,Jaipur,4,7976.46,0.0,31905.84,9211.71,New,Cash,4.5
+ORD10320,2025-01-12,Yoga Mat,Sports,Bengaluru,3,5251.45,10.0,14178.92,3571.56,Returning,Credit Card,3.8
+ORD10321,2025-10-25,Running Shoes,Sports,Ahmedabad,6,2731.37,10.0,14749.4,5513.37,Returning,UPI,4.0
+ORD10322,2025-08-14,Pillow,Home,Bengaluru,7,10422.08,5.0,69306.83,22531.15,Returning,Debit Card,4.4
+ORD10323,2025-08-13,T-Shirt,Clothing,Pune,1,4250.11,10.0,3825.1,629.12,Returning,UPI,2.5
+ORD10324,2025-09-05,Chair,Home,Pune,7,11086.88,10.0,69847.34,28898.09,Returning,Cash,5.0
+ORD10325,2025-02-12,Running Shoes,Sports,Kolkata,7,2607.14,10.0,16424.98,4152.24,Returning,Debit Card,3.7
+ORD10326,2025-09-30,Pillow,Home,Bengaluru,1,6786.68,0.0,6786.68,2641.28,Returning,Credit Card,4.4
+ORD10327,2025-04-01,Face Wash,Beauty,Bengaluru,1,6508.89,10.0,5858.0,999.62,Returning,Debit Card,4.5
+ORD10328,2025-07-08,Lamp,Home,Delhi,6,9969.48,0.0,59816.88,15487.52,Returning,Credit Card,5.0
+ORD10329,2025-09-05,Desk,Home,Kolkata,1,1795.39,20.0,1436.31,455.3,Returning,Credit Card,3.9
+ORD10330,2025-08-09,Jacket,Clothing,Kolkata,5,10932.76,25.0,40997.85,15069.08,Returning,Credit Card,2.3
+ORD10331,2025-04-28,Perfume,Beauty,Kolkata,1,6447.42,5.0,6125.05,1873.29,New,Cash,4.0
+ORD10332,2025-05-25,Mouse,Electronics,Jaipur,5,7095.4,0.0,35477.0,4753.49,New,Net Banking,4.2
+ORD10333,2025-06-23,Perfume,Beauty,Kolkata,2,6195.47,0.0,12390.94,3493.76,New,Cash,3.2
+ORD10334,2025-01-16,Dumbbells,Sports,Kolkata,1,576.9,10.0,519.21,153.2,New,Credit Card,4.1
+ORD10335,2025-09-23,Mouse,Electronics,Delhi,1,6040.52,20.0,4832.42,984.51,Returning,Net Banking,3.7
+ORD10336,2025-02-06,Lamp,Home,Chennai,2,3273.06,10.0,5891.51,1914.24,New,UPI,2.9
+ORD10337,2025-06-17,Mouse,Electronics,Bengaluru,4,4210.85,0.0,16843.4,5203.77,Returning,Credit Card,4.5
+ORD10338,2025-08-28,Face Wash,Beauty,Pune,1,7841.85,0.0,7841.85,2656.88,New,UPI,3.5
+ORD10339,2025-01-30,Mouse,Electronics,Kolkata,6,6047.71,0.0,36286.26,14521.63,New,Net Banking,3.7
+ORD10340,2025-12-30,Dumbbells,Sports,Bengaluru,5,1254.64,20.0,5018.56,1076.19,Returning,UPI,3.6
+ORD10341,2025-05-18,Headphones,Electronics,Bengaluru,3,1015.54,10.0,2741.96,443.92,Returning,Debit Card,5.0
+ORD10342,2025-01-06,Yoga Mat,Sports,Mumbai,7,2350.04,10.0,14805.25,2237.88,Returning,UPI,4.0
+ORD10343,2025-08-29,Sunscreen,Beauty,Ahmedabad,5,2411.99,5.0,11456.95,1825.49,Returning,Credit Card,4.1
+ORD10344,2025-07-23,Cookware Set,Home,Ahmedabad,5,7358.36,20.0,29433.44,8856.86,Returning,Cash,3.6
+ORD10345,2025-08-22,Face Wash,Beauty,Delhi,2,2257.1,5.0,4288.49,1527.81,Returning,Net Banking,4.4
+ORD10346,2025-10-02,Sunscreen,Beauty,Kolkata,5,10598.38,20.0,42393.52,10152.62,New,UPI,5.0
+ORD10347,2025-06-23,Dumbbells,Sports,Jaipur,4,2635.66,20.0,8434.11,1138.16,New,UPI,4.5
+ORD10348,2025-10-29,Hoodie,Clothing,Mumbai,7,1229.91,10.0,7748.43,1627.74,Returning,Credit Card,4.5
+ORD10349,2025-05-16,Desk,Home,Ahmedabad,4,10527.59,20.0,33688.29,9658.43,Returning,Net Banking,4.5
+ORD10350,2025-07-18,Webcam,Electronics,Delhi,5,3649.63,5.0,17335.74,3860.55,Returning,UPI,2.9
+ORD10351,2025-02-27,Chair,Home,Pune,3,5191.26,15.0,13237.71,2582.18,Returning,UPI,3.3
+ORD10352,2025-08-15,Headphones,Electronics,Delhi,1,11514.46,0.0,11514.46,1688.49,New,Debit Card,3.8
+ORD10353,2025-04-06,Desk,Home,Kolkata,1,11340.78,10.0,10206.7,2022.34,Returning,Credit Card,3.4
+ORD10354,2025-09-12,Pillow,Home,Pune,7,8621.77,0.0,60352.39,18531.03,Returning,UPI,3.1
+ORD10355,2025-10-20,Hoodie,Clothing,Bengaluru,6,966.93,0.0,5801.58,2086.89,Returning,Debit Card,2.5
+ORD10356,2025-11-10,Cookware Set,Home,Ahmedabad,3,7181.08,0.0,21543.24,6140.66,New,Cash,2.9
+ORD10357,2025-12-06,Perfume,Beauty,Bengaluru,5,11870.57,5.0,56385.21,19266.9,Returning,UPI,3.8
+ORD10358,2025-02-14,Shampoo,Beauty,Kolkata,1,11370.96,10.0,10233.86,1421.36,New,Cash,
+ORD10359,2025-02-20,Chair,Home,Jaipur,1,1406.13,10.0,1265.52,357.35,Returning,UPI,3.4
+ORD10360,2025-12-05,Desk,Home,Delhi,4,4842.21,5.0,18400.4,5413.79,New,Cash,4.1
+ORD10361,2025-05-20,Yoga Mat,Sports,Ahmedabad,5,3889.11,25.0,14584.16,4887.08,,Credit Card,3.7
+ORD10362,2025-01-10,Mouse,Electronics,Chennai,7,1687.28,20.0,9448.77,2258.22,New,Credit Card,4.9
+ORD10363,2025-04-15,Keyboard,Electronics,Kolkata,6,8383.36,0.0,50300.16,14002.71,Returning,UPI,3.9
+ORD10364,2025-11-02,Headphones,Electronics,Pune,2,3395.1,10.0,6111.18,2489.78,Returning,Net Banking,4.6
+ORD10365,2025-05-10,Chair,Home,Delhi,6,4236.66,10.0,22877.96,3732.8,New,Debit Card,4.2
+ORD10366,2025-01-29,Jacket,Clothing,Chennai,4,1220.75,15.0,4150.55,1376.01,Returning,Cash,2.9
+ORD10367,2025-09-21,Moisturizer,Beauty,Chennai,6,6050.92,5.0,34490.24,10597.1,Returning,Credit Card,3.9
+ORD10368,2025-03-13,Perfume,Beauty,Delhi,2,2024.29,,3441.29,1315.02,Returning,UPI,3.0
+ORD10369,2025-05-09,Jacket,Clothing,Bengaluru,1,5270.27,0.0,5270.27,1409.16,New,UPI,3.9
+ORD10370,2025-01-02,Water Bottle,Sports,Bengaluru,1,1848.61,5.0,1756.18,383.41,Returning,Debit Card,3.4
+ORD10371,2025-08-08,Shampoo,Beauty,Pune,7,11453.12,15.0,68146.06,10849.91,Returning,Credit Card,4.3
+ORD10372,2025-06-12,T-Shirt,Clothing,Ahmedabad,1,1868.04,10.0,1681.24,727.93,Returning,Cash,2.9
+ORD10373,2025-11-13,Jeans,Clothing,Jaipur,7,6334.36,20.0,35472.42,4568.86,Returning,Cash,4.0
+ORD10374,2025-05-03,Sneakers,Clothing,Mumbai,6,2484.21,0.0,14905.26,3245.47,Returning,Credit Card,4.5
+ORD10375,2025-03-16,Mouse,Electronics,Jaipur,2,1054.89,0.0,2109.78,751.46,New,Debit Card,4.7
+ORD10376,2025-03-02,Keyboard,Electronics,Kolkata,7,2547.36,0.0,17831.52,6820.97,Returning,Credit Card,3.4
+ORD10377,2025-03-15,Football,Sports,Kolkata,2,799.07,0.0,1598.14,563.01,New,Cash,4.0
+ORD10378,2025-06-14,Hoodie,Clothing,Ahmedabad,2,1801.86,,3603.72,580.24,New,Cash,4.1
+ORD10379,2025-02-01,Jeans,Clothing,Bengaluru,5,5997.79,10.0,26990.06,9550.2,New,Cash,5.0
+ORD10380,2025-05-27,Face Wash,Beauty,Delhi,3,7874.01,10.0,21259.83,6319.89,New,UPI,2.8
+ORD10381,2025-11-08,Chair,Home,Pune,3,1184.98,15.0,3021.7,656.03,Returning,Credit Card,3.3
+ORD10382,2025-10-08,Water Bottle,Sports,Jaipur,2,5376.07,5.0,10214.53,1657.24,Returning,Net Banking,5.0
+ORD10383,2025-08-21,Shampoo,Beauty,Kolkata,5,7037.78,0.0,35188.9,8187.45,New,Credit Card,3.8
+ORD10384,2025-11-22,Cookware Set,Home,Kolkata,1,2925.57,15.0,2486.73,501.01,Returning,UPI,2.5
+ORD10385,2025-10-12,Hoodie,Clothing,Chennai,2,4559.13,0.0,9118.26,3581.67,Returning,UPI,3.5
+ORD10386,2025-08-27,Yoga Mat,Sports,Mumbai,4,1001.24,20.0,3203.97,514.09,Returning,UPI,1.8
+ORD10387,2025-11-12,Moisturizer,Beauty,Mumbai,4,2758.55,0.0,11034.2,3961.42,Returning,Cash,4.2
+ORD10388,2025-02-15,Yoga Mat,Sports,Jaipur,5,5681.02,10.0,25564.59,10421.03,Returning,UPI,4.6
+ORD10389,2025-10-26,Headphones,Electronics,Pune,2,11886.74,20.0,19018.78,2431.35,Returning,Debit Card,3.3
+ORD10390,2025-04-18,Water Bottle,Sports,Pune,5,11955.74,10.0,53800.83,20630.4,Returning,Credit Card,3.6
+ORD10391,2025-09-25,Cookware Set,Home,Chennai,6,11758.52,10.0,63496.01,25709.84,Returning,UPI,4.7
+ORD10392,2025-11-30,Headphones,Electronics,Chennai,3,5163.57,15.0,13167.1,3205.04,New,Net Banking,2.6
+ORD10393,2025-07-01,Pillow,Home,Delhi,2,1106.06,0.0,2212.12,762.68,Returning,Cash,2.9
+ORD10394,2025-02-02,Sunscreen,Beauty,Mumbai,4,3984.35,15.0,13546.79,5499.93,Returning,Net Banking,3.8
+ORD10395,2025-05-16,Headphones,Electronics,Bengaluru,5,2966.92,20.0,11867.68,2986.26,Returning,Net Banking,3.4
+ORD10396,2025-05-29,Hoodie,Clothing,Mumbai,1,317.4,25.0,238.05,47.5,Returning,Net Banking,3.8
+ORD10397,2025-12-08,Perfume,Beauty,Jaipur,4,1278.52,10.0,4602.67,866.43,Returning,Cash,3.0
+ORD10398,2025-12-11,Jacket,Clothing,Chennai,2,5520.32,5.0,10488.61,4181.61,Returning,Debit Card,4.2
+ORD10399,2025-07-27,Sneakers,Clothing,Kolkata,4,4175.0,15.0,14195.0,3779.19,Returning,Cash,3.9
+ORD10400,2025-12-13,Jeans,Clothing,Bengaluru,7,2287.19,10.0,14409.3,2615.09,Returning,Debit Card,4.4
+ORD10401,2025-06-09,Sneakers,Clothing,Mumbai,4,8635.78,5.0,32815.96,13022.73,Returning,UPI,4.2
+ORD10402,2025-05-31,Football,Sports,Chennai,6,4381.82,0.0,26290.92,10029.06,Returning,Credit Card,4.2
+ORD10403,2025-11-02,Perfume,Beauty,Jaipur,3,10244.63,0.0,30733.89,13805.79,Returning,Debit Card,2.8
+ORD10404,2025-09-01,Headphones,Electronics,Pune,7,3005.58,10.0,18935.15,5242.59,Returning,UPI,4.4
+ORD10405,2025-07-10,Yoga Mat,Sports,Chennai,6,6529.96,0.0,39179.76,15113.79,New,Net Banking,
+ORD10406,2025-06-16,Water Bottle,Sports,Ahmedabad,7,2332.05,0.0,16324.35,3444.44,Returning,Net Banking,3.9
+ORD10407,2025-09-15,Jeans,Clothing,Mumbai,6,6019.31,0.0,36115.86,4784.25,New,Debit Card,4.8
+ORD10408,2025-10-03,Moisturizer,Beauty,Kolkata,5,1956.73,20.0,7826.92,2982.92,Returning,Debit Card,3.4
+ORD10409,2025-06-29,Monitor,Electronics,Delhi,4,2064.71,0.0,8258.84,1947.42,New,Net Banking,5.0
+ORD10410,2025-01-12,Yoga Mat,Sports,Jaipur,7,7404.85,0.0,51833.95,19701.81,Returning,Debit Card,5.0
+ORD10411,2025-02-07,Desk,Home,Mumbai,6,3275.86,10.0,17689.64,7855.22,Returning,Cash,4.6
+ORD10412,2025-02-22,Chair,Home,Ahmedabad,3,2192.55,0.0,6577.65,1313.41,New,Debit Card,3.2
+ORD10413,2025-06-18,Headphones,Electronics,Kolkata,1,11167.75,25.0,8375.81,2569.52,Returning,Credit Card,2.3
+ORD10414,2025-08-13,Water Bottle,Sports,Pune,1,659.59,20.0,527.67,72.59,Returning,Cash,4.9
+ORD10415,2025-10-21,Headphones,Electronics,Mumbai,2,6847.01,10.0,12324.62,3373.07,New,UPI,4.1
+ORD10416,2025-03-26,T-Shirt,Clothing,Delhi,1,6646.93,10.0,5982.24,2381.11,Returning,Credit Card,3.4
+ORD10417,2025-10-15,Monitor,Electronics,Mumbai,2,3119.72,5.0,5927.47,1787.57,New,Cash,4.9
+ORD10418,2025-09-01,Perfume,Beauty,Delhi,1,5515.35,0.0,5515.35,2112.63,New,Cash,3.3
+ORD10419,2025-01-19,Headphones,Electronics,Delhi,7,1189.69,5.0,7911.44,1267.81,New,Net Banking,3.7
+ORD10420,2025-05-09,Running Shoes,Sports,Kolkata,1,8697.05,0.0,8697.05,1930.76,Returning,Cash,4.4
+ORD10421,2025-04-21,Desk,Home,Delhi,5,2777.11,0.0,13885.55,4684.86,Returning,UPI,3.1
+ORD10422,2025-11-20,Webcam,Electronics,Jaipur,3,2441.62,10.0,6592.37,1818.3,Returning,Net Banking,3.9
+ORD10423,2025-12-03,Headphones,Electronics,Bengaluru,2,3881.31,0.0,7762.62,1778.2,Returning,Debit Card,4.9
+ORD10424,2025-10-27,Webcam,Electronics,Mumbai,5,10843.08,0.0,54215.4,10390.76,Returning,UPI,4.2
+ORD10425,2025-07-12,Pillow,Home,Pune,7,9588.13,10.0,60405.22,25584.72,Returning,Debit Card,5.0
+ORD10426,2025-06-29,Perfume,Beauty,Delhi,6,11370.67,10.0,61401.62,27174.44,Returning,UPI,4.9
+ORD10427,2025-04-24,Keyboard,Electronics,Delhi,7,7875.75,0.0,55130.25,22726.38,Returning,Debit Card,4.0
+ORD10428,2025-10-10,Water Bottle,Sports,Pune,5,8005.62,0.0,40028.1,12795.03,New,Debit Card,
+ORD10429,2025-02-01,Monitor,Electronics,Kolkata,5,5838.37,0.0,29191.85,8640.4,New,UPI,3.1
+ORD10430,2025-04-09,Face Wash,Beauty,Pune,2,10876.46,0.0,21752.92,8809.23,Returning,Net Banking,4.6
+ORD10431,2025-02-19,Water Bottle,Sports,Bengaluru,6,6203.89,20.0,29778.67,9360.02,Returning,Debit Card,
+ORD10432,2025-06-30,Shampoo,Beauty,Bengaluru,6,4357.46,20.0,20915.81,6363.94,New,Net Banking,3.7
+ORD10433,2025-04-20,Moisturizer,Beauty,Mumbai,2,7738.44,10.0,13929.19,5766.69,Returning,Debit Card,4.3
+ORD10434,2025-03-14,Sunscreen,Beauty,,3,6621.75,10.0,17878.73,2637.15,Returning,Debit Card,5.0
+ORD10435,2025-05-18,Keyboard,Electronics,Pune,5,1619.63,15.0,6883.43,1736.56,New,Net Banking,3.5
+ORD10436,2025-11-11,Mouse,Electronics,Jaipur,1,4803.8,10.0,4323.42,1391.2,New,Credit Card,3.5
+ORD10437,2025-07-23,Webcam,Electronics,Kolkata,6,3862.91,0.0,23177.46,6552.75,New,Net Banking,4.0
+ORD10438,2025-10-28,Cookware Set,Home,Bengaluru,2,10184.98,0.0,20369.96,7054.42,Returning,UPI,4.3
+ORD10439,2025-11-30,Moisturizer,Beauty,Mumbai,1,4639.28,10.0,4175.35,701.75,Returning,Net Banking,3.9
+ORD10440,2025-11-26,Cookware Set,Home,Mumbai,3,9885.43,10.0,26690.66,6946.11,Returning,Cash,4.8
+ORD10441,2025-05-09,Football,Sports,Mumbai,6,5392.32,0.0,32353.92,9275.36,New,Debit Card,3.4
+ORD10442,2025-11-17,Monitor,Electronics,Kolkata,2,9078.98,5.0,17250.06,2577.29,Returning,Credit Card,4.1
+ORD10443,2025-11-28,Shampoo,Beauty,Chennai,4,1753.09,5.0,6661.74,1155.59,New,Debit Card,4.4
+ORD10444,2025-12-17,Mouse,Electronics,Jaipur,6,11107.11,5.0,63310.53,11508.3,Returning,Debit Card,3.7
+ORD10445,2025-05-09,Jacket,Clothing,Pune,1,5844.63,10.0,5260.17,1975.45,Returning,Net Banking,4.7
+ORD10446,2025-03-25,Sunscreen,Beauty,Jaipur,6,3228.61,15.0,16465.91,6577.63,Returning,Net Banking,4.1
+ORD10447,2025-08-02,Water Bottle,Sports,Pune,3,3011.65,10.0,8131.46,1807.36,Returning,Debit Card,4.6
+ORD10448,2025-12-07,Chair,Home,Delhi,5,3291.17,0.0,16455.85,4860.2,Returning,Credit Card,4.2
+ORD10449,2025-11-25,Keyboard,Electronics,Mumbai,2,4495.68,0.0,8991.36,2017.43,New,Credit Card,4.3
+ORD10450,2025-07-28,Chair,Home,Pune,1,8652.61,20.0,6922.09,1377.45,Returning,Credit Card,3.5
+ORD10451,2025-02-24,Headphones,Electronics,Mumbai,6,11402.8,10.0,61575.12,21708.1,New,UPI,3.5
+ORD10452,2025-06-04,Dumbbells,Sports,Pune,6,8078.09,0.0,48468.54,17257.97,New,UPI,5.0
+ORD10453,2025-09-18,Face Wash,Beauty,Chennai,7,6633.92,5.0,44115.57,12706.41,Returning,Cash,4.5
+ORD10454,2025-07-24,Headphones,Electronics,Chennai,5,5465.88,20.0,21863.52,7864.94,Returning,Credit Card,3.2
+ORD10455,2025-05-07,Monitor,Electronics,Jaipur,4,9964.1,15.0,33877.94,7784.9,New,Debit Card,4.1
+ORD10456,2025-05-06,Headphones,Electronics,Pune,2,10218.44,20.0,16349.5,3328.41,Returning,Cash,2.1
+ORD10457,2025-01-22,Football,Sports,Chennai,3,3622.5,10.0,9780.75,2877.76,Returning,Cash,3.5
+ORD10458,2025-04-16,Sneakers,Clothing,Bengaluru,5,11448.03,10.0,51516.14,10877.43,Returning,Credit Card,4.8
+ORD10459,2025-09-02,Shampoo,Beauty,Delhi,3,4832.12,10.0,13046.72,3673.38,Returning,Cash,3.9
+ORD10460,2025-03-30,Desk,Home,Bengaluru,4,9630.93,0.0,38523.72,8273.06,New,UPI,4.1
+ORD10461,2025-12-29,Lamp,Home,Delhi,2,11606.82,15.0,19731.59,7414.35,Returning,Debit Card,1.6
+ORD10462,2025-01-31,Webcam,Electronics,Jaipur,4,8488.35,10.0,30558.06,6300.52,New,UPI,3.7
+ORD10463,2025-08-03,Water Bottle,Sports,Kolkata,2,2064.38,0.0,4128.76,883.59,New,Debit Card,4.3
+ORD10464,2025-07-01,Sneakers,Clothing,Bengaluru,1,7095.72,20.0,5676.58,2055.04,Returning,UPI,4.4
+ORD10465,2025-11-01,Lamp,Home,Chennai,1,1557.51,5.0,1479.63,394.37,Returning,Net Banking,4.8
+ORD10466,2025-11-21,Face Wash,Beauty,Mumbai,4,9501.33,0.0,38005.32,6375.28,New,Cash,3.8
+ORD10467,2025-07-18,Chair,Home,Chennai,3,3483.58,5.0,9928.2,3650.18,Returning,Credit Card,3.9
+ORD10468,2025-08-19,Yoga Mat,Sports,Pune,1,8388.3,20.0,6710.64,1389.95,Returning,Cash,2.9
+ORD10469,2025-09-13,Webcam,Electronics,Kolkata,4,10934.56,20.0,34990.59,4730.41,Returning,Credit Card,3.8
+ORD10470,2025-07-10,Chair,Home,Jaipur,2,2294.97,10.0,4130.95,678.05,New,Debit Card,3.0
+ORD10471,2025-03-09,Jeans,Clothing,Jaipur,1,4805.37,25.0,3604.03,1144.27,Returning,UPI,2.5
+ORD10472,2025-06-06,Cookware Set,Home,Chennai,1,7818.36,20.0,6254.69,1561.3,New,Debit Card,3.1
+ORD10473,2025-03-30,Webcam,Electronics,Chennai,4,5122.95,20.0,16393.44,2011.74,New,UPI,5.0
+ORD10474,2025-06-19,Keyboard,Electronics,Ahmedabad,7,2221.6,20.0,12440.96,3264.7,New,UPI,3.8
+ORD10475,2025-08-13,Jeans,Clothing,Mumbai,2,494.5,5.0,939.55,387.13,New,Debit Card,4.2
+ORD10476,2025-03-18,Jacket,Clothing,Jaipur,2,4968.19,15.0,8445.92,3674.04,New,Debit Card,3.6
+ORD10477,2025-04-02,Sneakers,Clothing,Ahmedabad,2,7843.13,10.0,14117.63,2671.0,New,Credit Card,2.6
+ORD10478,2025-10-28,Cookware Set,Home,Bengaluru,3,6951.71,15.0,17726.86,5498.92,Returning,UPI,
+ORD10479,2025-05-18,Cookware Set,Home,Delhi,6,2001.46,0.0,12008.76,4425.85,Returning,Debit Card,2.3
+ORD10480,2025-03-14,Hoodie,Clothing,Chennai,3,5490.72,15.0,14001.34,4694.2,New,Net Banking,3.6
+ORD10481,2025-09-18,T-Shirt,Clothing,Ahmedabad,5,4528.23,25.0,16980.86,3397.31,Returning,Cash,4.0
+ORD10482,2025-09-19,Keyboard,Electronics,Mumbai,7,3399.3,5.0,22605.34,6701.77,New,UPI,4.2
+ORD10483,2025-10-29,Desk,Home,Chennai,7,8791.86,25.0,46157.26,7541.87,Returning,Net Banking,3.4
+ORD10484,2025-10-05,T-Shirt,Clothing,Chennai,4,3819.38,5.0,14513.64,3011.21,Returning,Debit Card,2.5
+ORD10485,2025-12-29,Keyboard,Electronics,Bengaluru,5,6550.68,0.0,32753.4,4211.28,Returning,Debit Card,3.4
+ORD10486,2025-07-29,T-Shirt,Clothing,Kolkata,7,11090.2,0.0,77631.4,12172.12,New,UPI,3.4
+ORD10487,2025-04-15,Cookware Set,Home,Mumbai,6,6540.42,15.0,33356.14,12208.33,New,Credit Card,3.4
+ORD10488,2025-11-11,Headphones,Electronics,Ahmedabad,3,7461.72,10.0,20146.64,4684.3,Returning,Cash,4.8
+ORD10489,2025-04-07,Lamp,Home,Ahmedabad,1,1017.96,5.0,967.06,428.62,Returning,Credit Card,3.0
+ORD10490,2025-04-17,Lamp,Home,Ahmedabad,1,2260.89,10.0,2034.8,250.15,Returning,UPI,4.2
+ORD10491,2025-10-30,Face Wash,Beauty,Kolkata,7,1346.27,5.0,8952.7,3257.6,Returning,UPI,4.1
+ORD10492,2025-11-18,Desk,Home,Jaipur,4,9213.03,10.0,33166.91,7648.87,New,Net Banking,4.8
+ORD10493,2025-05-04,Chair,Home,Mumbai,3,10055.66,20.0,24133.58,4097.38,Returning,Net Banking,3.9
+ORD10494,2025-09-24,Hoodie,Clothing,Pune,3,2359.5,15.0,6016.72,2388.92,New,UPI,4.6
+ORD10495,2025-12-03,Moisturizer,Beauty,Ahmedabad,2,2748.37,15.0,4672.23,795.21,Returning,Net Banking,3.9
+ORD10496,2025-10-19,Desk,Home,Bengaluru,6,3980.01,10.0,21492.05,9584.57,Returning,Net Banking,4.3
+ORD10497,2025-01-02,Sneakers,Clothing,Bengaluru,5,7154.27,25.0,26828.51,8159.83,Returning,Credit Card,2.8
+ORD10498,2025-08-31,Pillow,Home,Delhi,7,7518.28,,52627.96,15484.6,Returning,Cash,1.9
+ORD10499,2025-03-04,Sneakers,Clothing,Chennai,3,8288.03,5.0,23620.89,7713.4,New,Credit Card,4.3
+ORD10500,2025-11-05,Chair,Home,Mumbai,4,10876.53,0.0,43506.12,11159.02,New,Credit Card,4.3
+ORD10501,2025-01-25,Sunscreen,Beauty,Jaipur,1,3646.23,10.0,3281.61,486.01,Returning,Cash,4.4
+ORD10502,2025-12-29,Water Bottle,Sports,Ahmedabad,7,7956.29,10.0,50124.63,17147.31,Returning,Credit Card,3.6
+ORD10503,2025-03-06,Water Bottle,Sports,Delhi,4,6782.72,15.0,23061.25,5969.27,Returning,Credit Card,5.0
+ORD10504,2025-06-03,Pillow,Home,Jaipur,4,3774.17,5.0,14341.85,2300.97,Returning,Credit Card,3.6
+ORD10505,2025-03-27,Pillow,Home,Jaipur,3,10902.87,0.0,32708.61,6375.28,New,UPI,4.3
+ORD10506,2025-10-25,Perfume,Beauty,Pune,2,1281.48,10.0,2306.66,1006.99,New,Net Banking,4.5
+ORD10507,2025-05-24,Sneakers,Clothing,Jaipur,7,8587.21,25.0,45082.85,6261.06,Returning,Cash,5.0
+ORD10508,2025-09-29,Perfume,Beauty,Chennai,4,8775.3,5.0,33346.14,14492.45,New,Net Banking,3.7
+ORD10509,2025-01-25,Lamp,Home,Bengaluru,5,10996.62,0.0,54983.1,14059.71,New,Debit Card,3.5
+ORD10510,2025-06-15,Keyboard,Electronics,Mumbai,1,6295.18,5.0,5980.42,1555.71,Returning,UPI,2.8
+ORD10511,2025-11-29,Headphones,Electronics,Jaipur,2,3961.22,10.0,7130.2,1358.24,Returning,Credit Card,5.0
+ORD10512,2025-12-05,Yoga Mat,Sports,Pune,6,9958.73,5.0,56764.76,22763.45,Returning,Credit Card,4.3
+ORD10513,2025-03-18,Mouse,Electronics,Delhi,1,9284.1,5.0,8819.9,3446.89,New,Net Banking,4.4
+ORD10514,2025-05-24,Jeans,Clothing,Ahmedabad,1,6078.74,10.0,5470.87,1104.05,New,Credit Card,5.0
+ORD10515,2025-05-30,Jacket,Clothing,Mumbai,6,9249.11,5.0,52719.93,21122.95,Returning,Cash,4.3
+ORD10516,2025-07-26,Mouse,Electronics,Pune,3,3324.33,5.0,9474.34,2795.72,Returning,UPI,3.0
+ORD10517,2025-07-16,Sneakers,Clothing,Jaipur,2,7135.65,0.0,14271.3,2976.37,New,Net Banking,3.8
+ORD10518,2025-02-08,Perfume,Beauty,Delhi,4,10402.42,20.0,33287.74,7825.62,New,Cash,3.2
+ORD10519,2025-10-06,Webcam,Electronics,Delhi,2,3918.12,10.0,7052.62,2683.53,New,Debit Card,3.7
+ORD10520,2025-03-24,Moisturizer,Beauty,Jaipur,1,5880.07,5.0,5586.07,1953.41,Returning,Credit Card,3.7
+ORD10521,2025-04-25,Dumbbells,Sports,Kolkata,1,11419.88,0.0,11419.88,1487.31,Returning,Credit Card,3.5
+ORD10522,2025-11-03,Sneakers,Clothing,Ahmedabad,1,9608.81,10.0,8647.93,2611.14,Returning,Credit Card,2.9
+ORD10523,2025-09-09,Headphones,Electronics,,2,10661.41,20.0,17058.26,7425.96,New,Debit Card,5.0
+ORD10524,2025-05-25,Desk,Home,Mumbai,5,4715.18,0.0,23575.9,8900.77,Returning,Net Banking,4.2
+ORD10525,2025-11-30,Mouse,Electronics,Chennai,3,11958.59,0.0,35875.77,12090.01,Returning,Credit Card,3.8
+ORD10526,2025-05-24,T-Shirt,Clothing,Bengaluru,1,1957.9,0.0,1957.9,235.28,New,Cash,4.6
+ORD10527,2025-07-26,Running Shoes,Sports,Jaipur,1,6297.43,10.0,5667.69,1984.33,New,Debit Card,4.4
+ORD10528,2025-03-31,Dumbbells,Sports,Jaipur,4,5829.39,20.0,18654.05,8231.83,Returning,Cash,4.2
+ORD10529,2025-03-08,Face Wash,Beauty,Bengaluru,6,9611.42,10.0,51901.67,14570.66,New,Cash,4.5
+ORD10530,2025-06-29,Sneakers,Clothing,Pune,3,10917.12,5.0,31113.79,13142.78,Returning,UPI,4.1
+ORD10531,2025-07-25,Face Wash,Beauty,Jaipur,1,8814.0,15.0,7491.9,2693.77,Returning,UPI,4.5
+ORD10532,2025-10-22,Shampoo,Beauty,Ahmedabad,2,7577.77,15.0,12882.21,1578.25,New,Net Banking,4.6
+ORD10533,2025-05-23,T-Shirt,Clothing,,4,5215.04,0.0,20860.16,4536.44,Returning,UPI,4.1
+ORD10534,2025-11-23,Desk,Home,Bengaluru,2,6197.36,0.0,12394.72,5370.38,Returning,Debit Card,3.8
+ORD10535,2025-08-10,Webcam,Electronics,Ahmedabad,7,6185.21,5.0,41131.65,12419.02,New,Cash,5.0
+ORD10536,2025-01-26,Keyboard,Electronics,Ahmedabad,6,391.37,15.0,1995.99,785.14,Returning,Debit Card,3.6
+ORD10537,2025-09-27,Pillow,Home,Ahmedabad,3,6111.09,15.0,15583.28,6380.24,New,UPI,4.3
+ORD10538,2025-07-29,Monitor,Electronics,Mumbai,7,10293.25,15.0,61244.84,15695.12,New,UPI,4.3
+ORD10539,2025-05-23,Webcam,Electronics,Ahmedabad,3,8554.9,20.0,20531.76,5813.23,Returning,Cash,3.5
+ORD10540,2025-06-20,Face Wash,Beauty,Bengaluru,1,9579.15,5.0,9100.19,1864.21,Returning,Net Banking,3.4
+ORD10541,2025-04-21,Running Shoes,Sports,Kolkata,7,4777.25,5.0,31768.71,4941.27,New,Credit Card,3.7
+ORD10542,2025-08-13,Cookware Set,Home,Chennai,7,6418.33,0.0,44928.31,16560.35,New,Debit Card,3.6
+ORD10543,2025-07-26,Shampoo,Beauty,Delhi,3,546.78,20.0,1312.27,190.82,Returning,Net Banking,2.8
+ORD10544,2025-06-13,Yoga Mat,Sports,Pune,5,4688.53,10.0,21098.38,5887.77,New,Net Banking,3.5
+ORD10545,2025-04-15,Webcam,Electronics,Delhi,2,5771.83,5.0,10966.48,3998.21,Returning,Debit Card,4.2
+ORD10546,2025-05-26,T-Shirt,Clothing,Mumbai,5,3174.23,0.0,15871.15,2712.23,Returning,Cash,5.0
+ORD10547,2025-07-01,Jacket,Clothing,Pune,5,520.21,15.0,2210.89,968.98,Returning,Net Banking,4.4
+ORD10548,2025-06-22,Mouse,Electronics,Chennai,5,8331.34,15.0,35408.2,9395.99,Returning,Cash,1.9
+ORD10549,2025-04-23,Sunscreen,Beauty,Chennai,4,5305.79,15.0,18039.69,3821.98,Returning,Debit Card,4.5
+ORD10550,2025-08-01,Jacket,Clothing,Pune,5,5075.79,0.0,25378.95,9075.7,New,Cash,3.6
+ORD10551,2025-03-24,T-Shirt,Clothing,Mumbai,4,3112.34,20.0,9959.49,1643.79,New,Credit Card,4.4
+ORD10552,2025-07-02,Mouse,Electronics,Bengaluru,6,6523.29,15.0,33268.78,12332.94,New,Net Banking,4.0
+ORD10553,2025-02-14,Webcam,Electronics,Ahmedabad,2,5340.62,15.0,9079.05,1569.24,New,UPI,3.8
+ORD10554,2025-06-22,Football,Sports,Ahmedabad,4,5766.72,15.0,19606.85,8314.88,Returning,Credit Card,3.9
+ORD10555,2025-10-14,Keyboard,Electronics,Delhi,3,7033.33,20.0,16879.99,6705.14,Returning,Credit Card,4.0
+ORD10556,2025-10-26,Webcam,Electronics,Delhi,4,224.95,20.0,719.84,233.43,Returning,Credit Card,5.0
+ORD10557,2025-09-11,T-Shirt,Clothing,Kolkata,1,10906.2,10.0,9815.58,1650.6,Returning,Debit Card,4.0
+ORD10558,2025-09-30,Desk,Home,Mumbai,3,992.39,10.0,2679.45,1077.91,Returning,Cash,4.9
+ORD10559,2025-01-25,Desk,Home,Delhi,7,5493.46,5.0,36531.51,5885.42,Returning,Net Banking,4.8
+ORD10560,2025-05-05,Desk,Home,Jaipur,1,2607.37,20.0,2085.9,780.52,Returning,Debit Card,4.5
+ORD10561,2025-08-27,Webcam,Electronics,Pune,5,6356.82,10.0,28605.69,8600.94,Returning,Cash,2.6
+ORD10562,2025-10-20,Jacket,Clothing,Pune,5,3470.73,0.0,17353.65,5789.14,Returning,Debit Card,4.9
+ORD10563,2025-08-01,Water Bottle,Sports,Bengaluru,4,10341.08,0.0,41364.32,17001.49,New,UPI,3.6
+ORD10564,2025-11-08,Lamp,Home,Delhi,1,4846.86,20.0,3877.49,536.56,Returning,Cash,4.6
+ORD10565,2025-04-10,Pillow,Home,Kolkata,1,7719.25,20.0,6175.4,1885.97,New,UPI,3.2
+ORD10566,2025-02-26,Sunscreen,Beauty,Kolkata,2,3099.22,25.0,4648.83,1032.93,Returning,Debit Card,3.1
+ORD10567,2025-02-01,Moisturizer,Beauty,Pune,1,379.96,10.0,341.96,88.96,Returning,Net Banking,5.0
+ORD10568,2025-08-01,Keyboard,Electronics,Delhi,1,4939.23,15.0,4198.35,1194.15,New,Cash,3.2
+ORD10569,2025-08-31,Sneakers,Clothing,Bengaluru,2,6507.36,20.0,10411.78,2566.81,New,Debit Card,4.9
+ORD10570,2025-04-15,Pillow,Home,Kolkata,2,5595.63,5.0,10631.7,1632.47,New,Credit Card,4.1
+ORD10571,2025-10-14,Sneakers,Clothing,Mumbai,6,11549.87,0.0,69299.22,15192.25,Returning,Net Banking,3.7
+ORD10572,2025-09-27,Yoga Mat,Sports,Mumbai,5,8526.04,25.0,31972.65,8769.51,Returning,Net Banking,4.0
+ORD10573,2025-05-12,Desk,Home,Bengaluru,1,11948.69,0.0,11948.69,2832.9,Returning,Credit Card,3.0
+ORD10574,2025-03-29,Perfume,Beauty,Mumbai,5,3646.46,10.0,16409.07,4100.46,Returning,UPI,4.0
+ORD10575,2025-09-28,Yoga Mat,Sports,Pune,1,9500.28,15.0,8075.24,2479.66,Returning,Debit Card,3.1
+ORD10576,2025-09-03,Desk,Home,Mumbai,3,6733.37,15.0,17170.09,4186.55,Returning,Cash,3.7
+ORD10577,2025-03-04,Football,Sports,Mumbai,1,7399.36,5.0,7029.39,2134.28,Returning,Net Banking,4.7
+ORD10578,2025-04-04,Cookware Set,Home,Kolkata,1,11832.36,15.0,10057.51,2011.37,New,Net Banking,4.2
+ORD10579,2025-06-27,Dumbbells,Sports,Pune,1,7899.75,0.0,7899.75,1029.01,Returning,Credit Card,2.8
+ORD10580,2025-07-06,Jacket,Clothing,Pune,4,10800.98,20.0,34563.14,4605.35,New,Credit Card,4.7
+ORD10581,2025-03-02,Pillow,Home,Kolkata,4,8750.14,0.0,35000.56,6270.6,New,Net Banking,4.0
+ORD10582,2025-12-13,Lamp,Home,Mumbai,3,1659.53,15.0,4231.8,1063.96,Returning,Credit Card,3.6
+ORD10583,2025-05-22,Webcam,Electronics,Jaipur,5,8438.17,15.0,35862.22,7270.01,New,Debit Card,4.6
+ORD10584,2025-05-20,Hoodie,Clothing,Chennai,6,5889.14,0.0,35334.84,13824.55,Returning,Credit Card,3.9
+ORD10585,2025-01-23,Running Shoes,Sports,Jaipur,6,11037.76,0.0,66226.56,19333.12,Returning,Credit Card,3.1
+ORD10586,2025-11-16,Pillow,Home,Bengaluru,5,9710.99,15.0,41271.71,15067.86,New,Debit Card,5.0
+ORD10587,2025-03-27,Monitor,Electronics,Mumbai,4,1384.0,0.0,5536.0,2484.82,Returning,Credit Card,4.0
+ORD10588,2025-12-27,Sneakers,Clothing,Delhi,4,1736.9,0.0,6947.6,909.97,Returning,Debit Card,3.9
+ORD10589,2025-07-01,Webcam,Electronics,Jaipur,2,974.89,10.0,1754.8,289.42,Returning,Credit Card,3.7
+ORD10590,2025-11-16,Mouse,Electronics,Ahmedabad,4,5994.95,20.0,19183.84,5380.67,New,UPI,4.9
+ORD10591,2025-03-07,Football,Sports,Pune,1,1107.15,10.0,996.44,364.83,Returning,Cash,3.6
+ORD10592,2025-03-02,Sneakers,Clothing,Mumbai,7,8725.59,5.0,58025.17,12842.03,Returning,Net Banking,2.8
+ORD10593,2025-10-20,T-Shirt,Clothing,Kolkata,3,6695.45,25.0,15064.76,4617.58,Returning,Debit Card,3.5
+ORD10594,2025-10-27,Cookware Set,Home,Jaipur,6,10055.24,10.0,54298.3,10039.47,Returning,Credit Card,5.0
+ORD10595,2025-07-18,Monitor,Electronics,Bengaluru,7,3465.58,10.0,21833.15,2623.45,Returning,Cash,4.7
+ORD10596,2025-01-12,Sneakers,Clothing,Pune,4,6301.82,10.0,22686.55,7595.52,Returning,Debit Card,3.8
+ORD10597,2025-12-11,Moisturizer,Beauty,Bengaluru,7,1542.13,5.0,10255.16,3787.71,New,Debit Card,5.0
+ORD10598,2025-05-24,Chair,Home,Jaipur,4,10632.63,5.0,40403.99,14616.7,Returning,Debit Card,4.6
+ORD10599,2025-12-08,Football,Sports,Ahmedabad,1,2223.81,15.0,1890.24,792.38,Returning,Cash,3.8
+ORD10600,2025-11-14,Pillow,Home,Delhi,1,1362.99,0.0,1362.99,436.11,Returning,UPI,3.9
+ORD10601,2025-11-07,Pillow,Home,Kolkata,1,2579.85,15.0,2192.87,974.18,Returning,UPI,4.3
+ORD10602,2025-09-09,Shampoo,Beauty,Kolkata,7,9703.84,0.0,67926.88,28002.82,Returning,UPI,3.3
+ORD10603,2025-09-03,Water Bottle,Sports,Mumbai,4,1403.9,5.0,5334.82,1922.35,Returning,UPI,4.0
+ORD10604,2025-07-14,Perfume,Beauty,Delhi,3,7430.97,0.0,22292.91,8855.75,Returning,Net Banking,4.2
+ORD10605,2025-01-10,Running Shoes,Sports,Mumbai,4,8992.25,10.0,32372.1,6745.94,New,Cash,2.7
+ORD10606,2025-05-22,Moisturizer,Beauty,Chennai,2,9050.31,15.0,15385.53,6387.31,New,Cash,3.8
+ORD10607,2025-09-24,Football,Sports,Ahmedabad,7,2402.22,5.0,15974.76,2623.41,New,Cash,3.8
+ORD10608,2025-10-24,Mouse,Electronics,Ahmedabad,7,880.24,0.0,6161.68,2323.15,Returning,UPI,4.8
+ORD10609,2025-07-24,Shampoo,Beauty,Delhi,1,5468.36,0.0,5468.36,2264.8,Returning,Credit Card,2.5
+ORD10610,2025-09-16,Hoodie,Clothing,Bengaluru,6,2549.45,20.0,12237.36,5466.0,Returning,Cash,3.7
+ORD10611,2025-01-08,Chair,Home,Delhi,3,8436.36,5.0,24043.63,5144.91,Returning,Debit Card,3.6
+ORD10612,2025-06-20,Desk,Home,Kolkata,1,4376.81,15.0,3720.29,1359.08,New,Debit Card,4.8
+ORD10613,2025-07-05,Yoga Mat,Sports,Pune,7,5474.84,5.0,36407.69,10262.07,Returning,Cash,
+ORD10614,2025-11-22,Running Shoes,Sports,Kolkata,1,1494.8,0.0,1494.8,617.6,Returning,UPI,5.0
+ORD10615,2025-04-24,Jacket,Clothing,Kolkata,2,6875.47,15.0,11688.3,1459.31,New,Cash,4.5
+ORD10616,2025-03-25,Sunscreen,Beauty,Ahmedabad,1,2348.46,10.0,2113.61,863.67,New,Cash,3.7
+ORD10617,2025-05-09,Sunscreen,Beauty,Pune,4,8195.98,0.0,32783.92,10296.26,New,Debit Card,4.2
+ORD10618,2025-03-04,Jeans,Clothing,Mumbai,5,993.35,25.0,3725.06,629.37,New,Debit Card,3.7
+ORD10619,2025-07-23,Mouse,Electronics,Bengaluru,3,11714.35,0.0,35143.05,12974.37,New,UPI,4.7
+ORD10620,2025-08-23,Monitor,Electronics,Delhi,1,8261.64,5.0,7848.56,2840.39,Returning,Credit Card,2.9
+ORD10621,2025-10-20,Moisturizer,Beauty,Jaipur,1,2303.5,5.0,2188.32,400.89,New,Credit Card,3.3
+ORD10622,2025-12-21,Lamp,Home,Bengaluru,7,317.02,10.0,1997.23,718.6,New,Net Banking,4.4
+ORD10623,2025-01-27,Dumbbells,Sports,Chennai,6,4113.39,15.0,20978.29,9420.35,New,UPI,5.0
+ORD10624,2025-04-01,T-Shirt,Clothing,Bengaluru,7,1960.84,0.0,13725.88,4238.39,Returning,Credit Card,2.2
+ORD10625,2025-04-20,Dumbbells,Sports,Chennai,4,2738.17,20.0,8762.14,3906.72,Returning,UPI,5.0
+ORD10626,2025-04-02,Sneakers,Clothing,Delhi,4,10492.09,10.0,37771.52,5656.99,Returning,Credit Card,3.9
+ORD10627,2025-10-29,Face Wash,Beauty,Pune,6,7297.98,25.0,32840.91,7822.76,New,UPI,2.5
+ORD10628,2025-02-20,Monitor,Electronics,Bengaluru,5,2241.02,20.0,8964.08,2309.19,Returning,Credit Card,1.6
+ORD10629,2025-01-11,Chair,Home,Mumbai,4,6746.41,20.0,21588.51,8278.66,Returning,Cash,2.8
+ORD10630,2025-11-11,Perfume,Beauty,Jaipur,3,3181.0,10.0,8588.7,1881.08,Returning,Cash,4.0
+ORD10631,2025-12-17,Running Shoes,Sports,Jaipur,4,11717.98,5.0,44528.32,10085.93,Returning,Credit Card,3.9
+ORD10632,2025-03-24,Moisturizer,Beauty,Ahmedabad,1,538.17,10.0,484.35,208.29,Returning,Cash,4.5
+ORD10633,2025-05-02,Mouse,Electronics,Bengaluru,2,8827.97,15.0,15007.55,2391.01,Returning,Cash,3.6
+ORD10634,2025-07-03,T-Shirt,Clothing,Mumbai,6,9310.01,10.0,50274.05,13010.6,Returning,Net Banking,3.1
+ORD10635,2025-07-11,Headphones,Electronics,Mumbai,7,945.88,15.0,5627.99,1060.8,New,Net Banking,3.7
+ORD10636,2025-12-28,Webcam,Electronics,Jaipur,1,2186.65,0.0,2186.65,794.28,Returning,Credit Card,4.0
+ORD10637,2025-05-28,Perfume,Beauty,Ahmedabad,1,4704.03,20.0,3763.22,1541.88,Returning,Debit Card,4.2
+ORD10638,2025-01-05,Face Wash,Beauty,Jaipur,1,10437.63,0.0,10437.63,2277.4,Returning,Cash,3.4
+ORD10639,2025-06-04,Moisturizer,Beauty,Chennai,6,6513.45,20.0,31264.56,5878.32,Returning,Credit Card,4.7
+ORD10640,2025-07-23,Yoga Mat,Sports,Delhi,3,7915.39,0.0,23746.17,7660.73,Returning,Debit Card,3.5
+ORD10641,2025-07-08,Moisturizer,Beauty,Mumbai,3,9428.7,0.0,28286.1,12507.59,New,Debit Card,3.3
+ORD10642,2025-07-06,Moisturizer,Beauty,Mumbai,1,9963.26,20.0,7970.61,1434.52,Returning,Credit Card,3.6
+ORD10643,2025-12-03,Keyboard,Electronics,Chennai,7,5793.97,20.0,32446.23,12394.1,New,UPI,4.9
+ORD10644,2025-10-22,Mouse,Electronics,Jaipur,4,6179.2,15.0,21009.28,7103.65,Returning,UPI,3.9
+ORD10645,2025-04-02,Lamp,Home,Mumbai,6,8658.37,25.0,38962.66,9455.61,Returning,Cash,3.4
+ORD10646,2025-05-10,Water Bottle,Sports,Mumbai,5,3270.61,5.0,15535.4,6478.49,New,Net Banking,4.7
+ORD10647,2025-09-01,Monitor,Electronics,Mumbai,1,10275.7,20.0,8220.56,3503.94,New,Cash,5.0
+ORD10648,2025-05-30,Pillow,Home,Delhi,6,396.32,5.0,2259.02,997.4,New,Credit Card,4.2
+ORD10649,2025-06-06,Face Wash,Beauty,Ahmedabad,4,2469.89,10.0,8891.6,1311.59,Returning,UPI,5.0
+ORD10650,2025-03-03,Monitor,Electronics,Pune,5,9632.37,10.0,43345.67,15051.51,Returning,Cash,4.8
+ORD10651,2025-04-03,Hoodie,Clothing,Pune,2,4182.06,0.0,8364.12,1940.33,Returning,UPI,3.5
+ORD10652,2025-09-28,Yoga Mat,Sports,Pune,6,1925.52,10.0,10397.81,1284.67,New,Debit Card,4.0
+ORD10653,2025-11-04,Shampoo,Beauty,Ahmedabad,7,2363.04,15.0,14060.09,3220.9,Returning,Net Banking,3.0
+ORD10654,2025-10-14,Keyboard,Electronics,Mumbai,3,6439.46,0.0,19318.38,5345.76,Returning,UPI,3.8
+ORD10655,2025-04-23,Running Shoes,Sports,Mumbai,1,10177.25,20.0,8141.8,2264.21,New,Debit Card,3.5
+ORD10656,2025-02-19,Jacket,Clothing,Mumbai,6,987.21,10.0,5330.93,1735.84,New,Net Banking,3.7
+ORD10657,2025-02-28,Water Bottle,Sports,Mumbai,7,511.2,0.0,3578.4,902.02,Returning,Credit Card,3.4
+ORD10658,2025-05-24,T-Shirt,Clothing,Jaipur,4,5662.24,10.0,20384.06,2723.29,New,Net Banking,3.8
+ORD10659,2025-07-08,Chair,Home,Bengaluru,5,11480.82,0.0,57404.1,10903.65,New,Net Banking,4.4
+ORD10660,2025-11-22,Jeans,Clothing,Jaipur,2,3456.27,0.0,6912.54,2142.92,New,Debit Card,3.9
+ORD10661,2025-11-25,Jeans,Clothing,Delhi,1,11516.17,15.0,9788.74,3331.04,New,Credit Card,2.5
+ORD10662,2025-01-01,Dumbbells,Sports,Delhi,7,10669.02,0.0,74683.14,11832.39,New,Cash,3.4
+ORD10663,2025-09-16,Keyboard,Electronics,Mumbai,4,3505.15,0.0,14020.6,5681.02,New,Cash,2.8
+ORD10664,2025-04-20,Headphones,Electronics,Chennai,2,9830.83,15.0,16712.41,2835.04,Returning,Debit Card,4.2
+ORD10665,2025-03-14,Sneakers,Clothing,Bengaluru,5,8277.53,0.0,41387.65,15140.62,Returning,UPI,4.4
+ORD10666,2025-07-22,Sunscreen,Beauty,Ahmedabad,1,6215.1,20.0,4972.08,1063.24,Returning,Cash,4.2
+ORD10667,2025-01-13,Perfume,Beauty,Mumbai,1,5161.56,15.0,4387.33,807.04,Returning,Credit Card,3.4
+ORD10668,2025-05-02,Running Shoes,Sports,Ahmedabad,2,9813.71,0.0,19627.42,5742.81,Returning,UPI,4.2
+ORD10669,2025-07-21,T-Shirt,Clothing,Jaipur,4,9547.99,10.0,34372.76,13286.66,New,UPI,3.6
+ORD10670,2025-04-10,T-Shirt,Clothing,Bengaluru,3,9119.7,0.0,27359.1,4684.61,New,Debit Card,3.1
+ORD10671,2025-08-05,Mouse,Electronics,Chennai,2,11979.33,10.0,21562.79,7088.17,New,UPI,4.6
+ORD10672,2025-06-17,Desk,Home,Bengaluru,3,5820.37,0.0,17461.11,6009.69,Returning,Credit Card,4.7
+ORD10673,2025-10-19,Dumbbells,Sports,Ahmedabad,3,9712.04,20.0,23308.9,6565.99,Returning,Credit Card,4.8
+ORD10674,2025-03-08,Shampoo,Beauty,Mumbai,4,10370.37,0.0,41481.48,12710.82,Returning,Debit Card,3.5
+ORD10675,2025-01-21,Desk,Home,Jaipur,4,2657.49,15.0,9035.47,2029.3,Returning,Cash,4.9
+ORD10676,2025-07-13,Sneakers,Clothing,Chennai,7,648.49,0.0,4539.43,1837.22,Returning,Debit Card,3.6
+ORD10677,2025-04-04,Yoga Mat,Sports,Jaipur,6,4946.27,0.0,29677.62,9087.95,New,Debit Card,4.5
+ORD10678,2025-09-15,Cookware Set,Home,Chennai,3,10302.33,10.0,27816.29,4332.06,Returning,UPI,3.6
+ORD10679,2025-02-04,Keyboard,Electronics,Kolkata,7,3575.87,10.0,22527.98,9869.49,Returning,UPI,3.8
+ORD10680,2025-07-29,Jacket,Clothing,Chennai,4,8445.12,25.0,25335.36,7577.26,Returning,Net Banking,2.1
+ORD10681,2025-12-28,Mouse,Electronics,Pune,2,237.08,0.0,474.16,110.02,Returning,Cash,3.8
+ORD10682,2025-02-03,Webcam,Electronics,Ahmedabad,3,4361.07,0.0,13083.21,2054.79,Returning,UPI,4.1
+ORD10683,2025-04-21,Keyboard,Electronics,Delhi,6,7443.87,5.0,42430.06,10779.38,New,Debit Card,3.7
+ORD10684,2025-11-05,Jeans,Clothing,Pune,6,1687.62,5.0,9619.43,1711.49,Returning,UPI,5.0
+ORD10685,2025-07-14,Chair,Home,Jaipur,3,10774.79,20.0,25859.5,9736.41,Returning,UPI,3.1
+ORD10686,2025-03-05,Jeans,Clothing,Chennai,2,2001.85,20.0,3202.96,1068.42,Returning,Credit Card,3.5
+ORD10687,2025-03-19,T-Shirt,Clothing,Kolkata,2,10931.05,20.0,17489.68,2432.75,Returning,Cash,3.3
+ORD10688,2025-10-07,Yoga Mat,Sports,Chennai,1,2714.21,0.0,2714.21,427.84,New,Cash,3.5
+ORD10689,2025-11-11,Moisturizer,Beauty,Chennai,5,11932.2,10.0,53694.9,14276.16,Returning,Cash,4.8
+ORD10690,2025-05-12,Desk,Home,Mumbai,4,7316.27,15.0,24875.32,7290.68,Returning,UPI,5.0
+ORD10691,2025-06-22,Jeans,Clothing,Jaipur,4,1149.49,5.0,4368.06,1315.43,Returning,UPI,3.4
+ORD10692,2025-10-13,Dumbbells,Sports,Ahmedabad,5,923.54,15.0,3925.04,1690.12,Returning,Debit Card,3.4
+ORD10693,2025-03-06,Monitor,Electronics,Pune,6,1037.82,0.0,6226.92,968.38,New,Net Banking,3.1
+ORD10694,2025-03-17,Jeans,Clothing,Jaipur,6,7140.23,5.0,40699.31,7326.31,Returning,Cash,5.0
+ORD10695,2025-10-10,Water Bottle,Sports,Ahmedabad,1,9743.51,20.0,7794.81,2334.06,Returning,Cash,4.9
+ORD10696,2025-03-10,Pillow,Home,Ahmedabad,5,4925.11,5.0,23394.27,8370.11,Returning,UPI,3.9
+ORD10697,2025-10-09,Face Wash,Beauty,Pune,7,5421.3,25.0,28461.82,9586.97,Returning,Net Banking,2.9
+ORD10698,2025-07-01,Chair,Home,Chennai,6,7133.06,5.0,40658.44,16643.82,Returning,Net Banking,3.0
+ORD10699,2025-12-28,Lamp,Home,Jaipur,3,6466.53,0.0,19399.59,4109.02,Returning,Debit Card,4.1
+ORD10700,2025-01-13,Jeans,Clothing,Jaipur,3,8303.53,5.0,23665.06,6301.98,New,Credit Card,4.4
+ORD10701,2025-12-12,Jeans,Clothing,Mumbai,7,5740.66,0.0,40184.62,14978.65,Returning,Cash,2.3
+ORD10702,2025-03-24,T-Shirt,Clothing,Kolkata,1,8609.25,10.0,7748.32,1893.75,Returning,Cash,3.7
+ORD10703,2025-01-13,Headphones,Electronics,Delhi,4,11968.13,0.0,47872.52,6072.82,New,Net Banking,5.0
+ORD10704,2025-09-22,Football,Sports,Jaipur,1,4301.03,10.0,3870.93,1585.57,Returning,UPI,3.8
+ORD10705,2025-07-14,Sneakers,Clothing,Kolkata,7,294.75,20.0,1650.6,493.03,New,Debit Card,5.0
+ORD10706,2025-11-02,Chair,Home,Chennai,1,1638.66,5.0,1556.73,446.67,Returning,Cash,4.5
+ORD10707,2025-02-09,Perfume,Beauty,Kolkata,1,6709.14,0.0,6709.14,2649.82,New,Credit Card,3.1
+ORD10708,2025-01-30,Moisturizer,Beauty,Chennai,3,4229.45,10.0,11419.52,3135.56,Returning,Net Banking,3.8
+ORD10709,2025-07-27,Hoodie,Clothing,Chennai,2,11288.79,15.0,19190.94,4798.26,Returning,UPI,3.9
+ORD10710,2025-11-18,Chair,Home,Bengaluru,4,7585.24,10.0,27306.86,10870.21,Returning,UPI,3.2
+ORD10711,2025-05-29,Football,Sports,Bengaluru,3,6316.21,0.0,18948.63,7559.39,New,Cash,3.2
+ORD10712,2025-10-19,Shampoo,Beauty,Chennai,3,9606.77,10.0,25938.28,4342.2,Returning,UPI,5.0
+ORD10713,2025-11-27,Face Wash,Beauty,Mumbai,4,3214.29,10.0,11571.44,4018.09,Returning,Debit Card,3.2
+ORD10714,2025-11-14,Water Bottle,Sports,Jaipur,4,9863.9,5.0,37482.82,9070.47,Returning,Credit Card,4.9
+ORD10715,2025-07-05,Moisturizer,Beauty,Chennai,7,186.27,0.0,1303.89,317.06,New,Cash,3.7
+ORD10716,2025-09-12,Mouse,Electronics,Mumbai,4,7493.18,25.0,22479.54,3890.62,New,UPI,4.0
+ORD10717,2025-07-11,Pillow,Home,Ahmedabad,4,11226.87,0.0,44907.48,9243.52,Returning,Credit Card,4.4
+ORD10718,2025-09-04,Monitor,Electronics,Pune,5,9486.14,0.0,47430.7,8187.0,Returning,Net Banking,3.5
+ORD10719,2025-07-26,Lamp,Home,Chennai,2,10265.57,0.0,20531.14,5003.01,New,Credit Card,4.5
+ORD10720,2025-07-11,Water Bottle,Sports,Jaipur,5,4853.91,10.0,21842.6,6589.46,Returning,Debit Card,2.4
+ORD10721,2025-06-09,Pillow,Home,Kolkata,7,9917.23,10.0,62478.55,20000.82,New,Net Banking,4.4
+ORD10722,2025-08-27,Hoodie,Clothing,Pune,3,6677.36,0.0,20032.08,6508.83,Returning,Cash,2.0
+ORD10723,2025-10-02,Mouse,Electronics,Pune,2,7479.7,10.0,13463.46,4199.66,New,Cash,3.8
+ORD10724,2025-12-02,Running Shoes,Sports,Mumbai,3,848.15,15.0,2162.78,880.96,Returning,Net Banking,4.7
+ORD10725,2025-08-12,Mouse,Electronics,Ahmedabad,2,2538.39,5.0,4822.94,1495.56,New,Cash,4.5
+ORD10726,2025-02-06,Webcam,Electronics,Pune,5,6678.93,20.0,26715.72,8588.65,New,Net Banking,3.0
+ORD10727,2025-08-03,Hoodie,Clothing,,7,846.79,5.0,5631.15,2469.77,New,Debit Card,3.1
+ORD10728,2025-04-26,Webcam,Electronics,Pune,5,8936.14,0.0,44680.7,16049.61,New,Net Banking,3.4
+ORD10729,2025-01-10,Jacket,Clothing,Jaipur,1,10104.68,25.0,7578.51,1529.88,Returning,Cash,4.1
+ORD10730,2025-01-27,Pillow,Home,Ahmedabad,3,11056.29,20.0,26535.1,6879.97,Returning,Credit Card,2.4
+ORD10731,2025-08-04,Jeans,Clothing,Delhi,5,1355.96,5.0,6440.81,1184.88,Returning,Debit Card,4.0
+ORD10732,2025-12-11,Mouse,Electronics,Mumbai,3,11285.68,20.0,27085.63,7337.85,Returning,Credit Card,4.2
+ORD10733,2025-07-04,Monitor,Electronics,Chennai,5,951.3,10.0,4280.85,719.84,Returning,Credit Card,3.8
+ORD10734,2025-06-12,T-Shirt,Clothing,Ahmedabad,5,5767.57,5.0,27395.96,5131.2,New,Credit Card,4.4
+ORD10735,2025-02-02,Monitor,Electronics,Ahmedabad,3,10106.97,20.0,24256.73,10128.79,New,Debit Card,4.2
+ORD10736,2025-09-04,Face Wash,Beauty,Pune,5,983.19,15.0,4178.56,533.13,Returning,Credit Card,3.6
+ORD10737,2025-01-21,Mouse,Electronics,Chennai,3,366.04,5.0,1043.21,464.37,New,Cash,
+ORD10738,2025-11-04,Jacket,Clothing,Mumbai,1,445.63,10.0,401.07,101.49,Returning,Credit Card,4.1
+ORD10739,2025-10-25,Jacket,Clothing,Kolkata,3,6208.55,5.0,17694.37,3334.88,Returning,Debit Card,3.2
+ORD10740,2025-12-28,Jacket,Clothing,Bengaluru,4,9767.42,0.0,39069.68,13302.25,Returning,UPI,3.5
+ORD10741,2025-04-14,Mouse,Electronics,Jaipur,1,1660.01,25.0,1245.01,314.33,Returning,Credit Card,4.4
+ORD10742,2025-03-01,Mouse,Electronics,Pune,7,1626.63,10.0,10247.77,3386.88,Returning,Credit Card,5.0
+ORD10743,2025-04-20,Football,Sports,Pune,4,6887.28,10.0,24794.21,10661.44,Returning,Net Banking,4.0
+ORD10744,2025-10-19,Mouse,Electronics,Mumbai,1,2926.4,10.0,2633.76,1177.84,New,Debit Card,4.4
+ORD10745,2025-03-21,Pillow,Home,Mumbai,7,8803.03,10.0,55459.09,23220.47,New,UPI,2.8
+ORD10746,2025-11-20,Desk,Home,Bengaluru,6,11403.18,5.0,64998.13,27138.33,New,Credit Card,4.2
+ORD10747,2025-02-26,Sneakers,Clothing,Jaipur,1,9227.5,25.0,6920.62,1719.13,New,Cash,4.0
+ORD10748,2025-01-18,Hoodie,Clothing,Delhi,2,10544.53,10.0,18980.15,5247.34,Returning,UPI,5.0
+ORD10749,2025-03-22,Perfume,Beauty,Chennai,3,6307.09,15.0,16083.08,4820.05,New,UPI,3.6
+ORD10750,2025-10-03,Yoga Mat,Sports,Mumbai,4,10012.98,10.0,36046.73,7990.33,New,Credit Card,3.8
+ORD10751,2025-08-08,Sneakers,Clothing,Bengaluru,6,2317.4,5.0,13209.18,5870.79,Returning,Credit Card,4.8
+ORD10752,2025-05-10,Jeans,Clothing,Bengaluru,3,959.92,0.0,2879.76,1038.37,Returning,Debit Card,3.9
+ORD10753,2025-08-28,T-Shirt,Clothing,Bengaluru,5,7923.04,5.0,37634.44,7280.77,Returning,UPI,3.1
+ORD10754,2025-08-25,Pillow,Home,Pune,1,765.64,0.0,765.64,114.62,Returning,Cash,5.0
+ORD10755,2025-07-22,Face Wash,Beauty,Pune,5,10725.9,15.0,45585.08,13919.36,Returning,Credit Card,3.1
+ORD10756,2025-07-07,Webcam,Electronics,Chennai,7,8344.92,20.0,46731.55,19772.6,New,Cash,3.9
+ORD10757,2025-02-07,Sneakers,Clothing,Ahmedabad,4,11433.58,5.0,43447.6,8099.48,Returning,Debit Card,4.3
+ORD10758,2025-04-05,Water Bottle,Sports,Mumbai,4,3869.56,5.0,14704.33,2321.72,New,Credit Card,4.2
+ORD10759,2025-07-12,Monitor,Electronics,Kolkata,3,5910.98,15.0,15073.0,4725.27,Returning,Debit Card,3.8
+ORD10760,2025-02-19,Hoodie,Clothing,Ahmedabad,7,8939.03,0.0,62573.21,23132.86,Returning,UPI,3.9
+ORD10761,2025-06-23,Face Wash,Beauty,Jaipur,1,3026.93,20.0,2421.54,1054.55,Returning,Cash,3.8
+ORD10762,2025-02-12,Webcam,Electronics,Chennai,3,6570.91,5.0,18727.09,4774.33,Returning,Credit Card,3.1
+ORD10763,2025-10-15,Headphones,Electronics,Pune,1,7964.69,0.0,7964.69,1192.66,Returning,Credit Card,5.0
+ORD10764,2025-02-07,Keyboard,Electronics,Ahmedabad,7,11748.88,0.0,82242.16,18611.15,Returning,UPI,3.8
+ORD10765,2025-02-03,Yoga Mat,Sports,Bengaluru,4,8974.73,20.0,28719.14,9916.95,Returning,Credit Card,4.5
+ORD10766,2025-08-21,Mouse,Electronics,Chennai,7,1549.85,0.0,10848.95,2580.39,Returning,Credit Card,3.7
+ORD10767,2025-03-22,Monitor,Electronics,Delhi,5,5782.7,15.0,24576.48,4311.14,Returning,Credit Card,3.7
+ORD10768,2025-05-09,Keyboard,Electronics,Delhi,4,7126.93,0.0,28507.72,8352.08,New,Net Banking,3.6
+ORD10769,2025-04-25,Webcam,Electronics,Ahmedabad,4,1887.48,0.0,7549.92,1355.08,Returning,Credit Card,2.8
+ORD10770,2025-03-21,Pillow,Home,Bengaluru,2,5268.8,20.0,8430.08,2703.27,New,UPI,3.9
+ORD10771,2025-10-06,Sneakers,Clothing,Bengaluru,4,3515.47,0.0,14061.88,4710.63,Returning,Debit Card,3.7
+ORD10772,2025-09-10,Cookware Set,Home,Delhi,5,1558.11,0.0,7790.55,2006.95,New,Credit Card,4.9
+ORD10773,2025-03-29,Desk,Home,Delhi,7,6217.7,10.0,39171.51,11620.36,Returning,Debit Card,3.0
+ORD10774,2025-09-08,Dumbbells,Sports,Chennai,4,2112.75,20.0,6760.8,862.36,New,Cash,3.5
+ORD10775,2025-09-18,Webcam,Electronics,Mumbai,7,7147.87,5.0,47533.34,13289.92,New,UPI,3.3
+ORD10776,2025-07-16,Football,Sports,Bengaluru,7,2160.91,0.0,15126.37,4884.2,Returning,Debit Card,5.0
+ORD10777,2025-07-31,Pillow,Home,Mumbai,4,8724.6,25.0,26173.8,8367.03,New,UPI,3.3
+ORD10778,2025-12-08,Keyboard,Electronics,Mumbai,4,2463.61,15.0,8376.27,2254.72,Returning,UPI,4.4
+ORD10779,2025-06-15,Moisturizer,Beauty,Delhi,1,10770.98,20.0,8616.78,2868.35,Returning,UPI,4.8
+ORD10780,2025-05-21,Yoga Mat,Sports,Ahmedabad,2,460.58,15.0,782.99,165.56,New,UPI,3.9
+ORD10781,2025-07-16,Jeans,Clothing,Ahmedabad,7,6335.67,15.0,37697.24,12228.28,New,Credit Card,2.9
+ORD10782,2025-11-02,Yoga Mat,Sports,Jaipur,1,3943.24,5.0,3746.08,1210.85,Returning,Net Banking,2.9
+ORD10783,2025-09-16,Sneakers,Clothing,Mumbai,3,2817.16,5.0,8028.91,1978.31,Returning,Net Banking,4.7
+ORD10784,2025-01-28,Lamp,Home,Bengaluru,5,5738.49,15.0,24388.58,10485.15,Returning,UPI,3.0
+ORD10785,2025-06-17,Running Shoes,Sports,Pune,2,10127.93,15.0,17217.48,4024.29,New,Net Banking,4.3
+ORD10786,2025-09-28,Hoodie,Clothing,Kolkata,7,10996.03,25.0,57729.16,16358.09,Returning,Cash,4.1
+ORD10787,2025-03-23,Shampoo,Beauty,Mumbai,5,3743.5,10.0,16845.75,5062.17,Returning,Debit Card,4.3
+ORD10788,2025-12-27,Jacket,Clothing,Jaipur,1,1977.79,5.0,1878.9,399.54,Returning,Cash,4.4
+ORD10789,2025-10-22,Face Wash,Beauty,Mumbai,2,8683.66,10.0,15630.59,3122.61,New,Debit Card,3.3
+ORD10790,2025-11-06,Cookware Set,Home,Bengaluru,6,7046.68,10.0,38052.07,6496.78,New,Credit Card,3.2
+ORD10791,2025-01-30,Headphones,Electronics,Delhi,7,2532.04,10.0,15951.85,5205.33,New,Debit Card,4.6
+ORD10792,2025-07-31,Sneakers,Clothing,Chennai,7,9159.51,15.0,54499.08,18642.91,Returning,Cash,3.5
+ORD10793,2025-07-12,Sneakers,Clothing,Jaipur,6,6299.33,10.0,34016.38,7288.59,Returning,Cash,1.8
+ORD10794,2025-08-17,Headphones,Electronics,Jaipur,1,7892.73,0.0,7892.73,2036.36,Returning,UPI,4.5
+ORD10795,2025-11-07,Monitor,Electronics,Bengaluru,6,4408.17,10.0,23804.12,5748.83,Returning,Net Banking,3.2
+ORD10796,2025-05-09,T-Shirt,Clothing,Bengaluru,1,5353.31,10.0,4817.98,1284.85,New,Credit Card,4.4
+ORD10797,2025-07-14,Keyboard,Electronics,Mumbai,1,2287.05,20.0,1829.64,356.8,Returning,Net Banking,5.0
+ORD10798,2025-09-06,Webcam,Electronics,Mumbai,5,9114.71,10.0,41016.2,15885.02,New,Credit Card,4.0
+ORD10799,2025-10-02,Perfume,Beauty,Jaipur,4,2010.58,10.0,7238.09,1929.78,New,UPI,4.8
+ORD10800,2025-10-09,Moisturizer,Beauty,Kolkata,5,9372.89,10.0,42178.0,16779.52,Returning,Net Banking,4.1
+ORD10801,2025-05-03,Perfume,Beauty,Pune,6,9606.39,10.0,51874.51,16371.95,New,Debit Card,5.0
+ORD10802,2025-12-31,Hoodie,Clothing,Jaipur,1,8997.22,0.0,8997.22,2077.3,Returning,Credit Card,3.2
+ORD10803,2025-01-04,Running Shoes,Sports,Pune,4,380.16,20.0,1216.51,349.49,Returning,UPI,4.0
+ORD10804,2025-06-29,Lamp,Home,Ahmedabad,6,3386.63,20.0,16255.82,5278.83,Returning,UPI,4.5
+ORD10805,2025-08-11,Keyboard,Electronics,Mumbai,4,5699.8,10.0,20519.28,3241.22,Returning,UPI,3.8
+ORD10806,2025-01-23,Monitor,Electronics,Ahmedabad,4,7207.2,10.0,25945.92,5058.61,Returning,Net Banking,4.9
+ORD10807,2025-06-14,Perfume,Beauty,Mumbai,4,11042.78,0.0,44171.12,12205.54,New,UPI,3.7
+ORD10808,2025-08-06,Webcam,Electronics,Delhi,7,4600.93,10.0,28985.86,3956.06,Returning,UPI,5.0
+ORD10809,2025-08-10,Desk,Home,Mumbai,1,10519.03,10.0,9467.13,2934.43,Returning,Net Banking,5.0
+ORD10810,2025-02-13,Dumbbells,Sports,Mumbai,7,2086.64,15.0,12415.51,2358.15,Returning,Net Banking,4.2
+ORD10811,2025-04-12,Webcam,Electronics,Jaipur,6,4549.67,0.0,27298.02,10771.28,New,Credit Card,4.4
+ORD10812,2025-03-31,Keyboard,Electronics,Bengaluru,6,769.54,15.0,3924.65,1395.95,New,Cash,5.0
+ORD10813,2025-08-22,Dumbbells,Sports,Mumbai,3,8948.5,5.0,25503.22,8631.1,New,Debit Card,3.1
+ORD10814,2025-05-01,Cookware Set,Home,Kolkata,4,1935.24,15.0,6579.82,2731.15,Returning,Debit Card,3.0
+ORD10815,2025-07-28,Mouse,Electronics,Pune,3,3195.69,10.0,8628.36,2453.94,Returning,Credit Card,5.0
+ORD10816,2025-09-24,Dumbbells,Sports,Pune,2,9336.51,0.0,18673.02,7218.13,Returning,Cash,4.2
+ORD10817,2025-10-19,Yoga Mat,Sports,Pune,7,6486.39,10.0,40864.26,9836.79,New,Net Banking,3.8
+ORD10818,2025-03-09,Desk,Home,Delhi,4,315.58,20.0,1009.86,391.09,Returning,Cash,4.0
+ORD10819,2025-11-26,Cookware Set,Home,Kolkata,6,176.49,10.0,953.05,390.03,New,Net Banking,2.1
+ORD10820,2025-03-02,Jacket,Clothing,Jaipur,1,6201.33,0.0,6201.33,807.42,New,UPI,3.8
+ORD10821,2025-01-08,Monitor,Electronics,Kolkata,6,3763.72,10.0,20324.09,4731.06,New,Cash,3.4
+ORD10822,2025-01-17,Chair,Home,Ahmedabad,5,2286.69,5.0,10861.78,1531.2,Returning,Net Banking,4.7
+ORD10823,2025-03-15,Sneakers,Clothing,Chennai,7,7421.09,10.0,46752.87,13480.58,Returning,Debit Card,4.8
+ORD10824,2025-11-15,Pillow,Home,Pune,1,2856.97,10.0,2571.27,1128.73,New,Net Banking,4.5
+ORD10825,2025-03-17,Shampoo,Beauty,Mumbai,4,7167.65,0.0,28670.6,7467.47,Returning,Credit Card,4.3
+ORD10826,2025-09-11,Monitor,Electronics,Chennai,4,4644.3,10.0,16719.48,4443.23,Returning,Net Banking,2.8
+ORD10827,2025-06-02,Desk,Home,Mumbai,4,2362.94,15.0,8034.0,3575.6,New,Net Banking,4.5
+ORD10828,2025-01-15,Keyboard,Electronics,Pune,1,1786.54,,1518.56,251.76,New,Cash,4.5
+ORD10829,2025-06-12,Running Shoes,Sports,Chennai,4,2956.8,0.0,11827.2,2902.51,Returning,Cash,5.0
+ORD10830,2025-01-11,Hoodie,Clothing,Ahmedabad,3,503.51,5.0,1435.0,293.1,Returning,Debit Card,5.0
+ORD10831,2025-06-23,Cookware Set,Home,Ahmedabad,5,3801.3,10.0,17105.85,4909.48,Returning,Credit Card,2.6
+ORD10832,2025-07-23,Chair,Home,Jaipur,2,10838.16,0.0,21676.32,5330.8,New,Debit Card,3.7
+ORD10833,2025-07-10,Sneakers,Clothing,Ahmedabad,4,10001.64,10.0,36005.9,13143.41,Returning,Net Banking,3.4
+ORD10834,2025-04-14,Face Wash,Beauty,Jaipur,5,4558.24,0.0,22791.2,2932.31,Returning,UPI,4.1
+ORD10835,2025-10-07,Sunscreen,Beauty,Bengaluru,1,6973.63,0.0,6973.63,2215.96,Returning,Credit Card,4.0
+ORD10836,2025-08-06,Desk,Home,Ahmedabad,6,6873.22,15.0,35053.42,13896.3,Returning,Debit Card,3.8
+ORD10837,2025-04-03,Moisturizer,Beauty,Kolkata,6,9970.54,5.0,56832.08,24525.77,Returning,Credit Card,4.8
+ORD10838,2025-06-08,Water Bottle,Sports,Ahmedabad,1,2950.04,15.0,2507.53,601.97,New,Cash,3.1
+ORD10839,2025-02-09,Hoodie,Clothing,Mumbai,1,3662.19,0.0,3662.19,459.55,Returning,Credit Card,3.2
+ORD10840,2025-12-04,Lamp,Home,Mumbai,6,3726.16,10.0,20121.26,3106.48,Returning,Cash,3.2
+ORD10841,2025-10-02,Keyboard,Electronics,Mumbai,2,634.31,5.0,1205.19,263.1,New,UPI,3.7
+ORD10842,2025-04-16,Moisturizer,Beauty,Mumbai,7,3879.05,15.0,23080.35,2841.25,Returning,Credit Card,3.0
+ORD10843,2025-09-04,Cookware Set,Home,Kolkata,4,10553.28,15.0,35881.15,7587.67,Returning,Cash,4.0
+ORD10844,2025-09-05,Jacket,Clothing,Pune,3,10957.05,5.0,31227.59,10556.4,Returning,Debit Card,3.9
+ORD10845,2025-08-11,Monitor,Electronics,Kolkata,2,1449.18,10.0,2608.52,656.3,Returning,Cash,
+ORD10846,2025-01-20,Water Bottle,Sports,Pune,5,5577.99,0.0,27889.95,11816.33,Returning,Cash,4.7
+ORD10847,2025-11-17,Sneakers,Clothing,Mumbai,1,4668.98,10.0,4202.08,1583.53,New,Credit Card,4.0
+ORD10848,2025-12-15,Face Wash,Beauty,Delhi,3,5948.91,0.0,17846.73,5571.96,Returning,Debit Card,4.9
+ORD10849,2025-12-22,Headphones,Electronics,Bengaluru,3,6723.43,10.0,18153.26,6959.96,Returning,Net Banking,3.8
+ORD10850,2025-12-24,Dumbbells,Sports,Ahmedabad,2,390.07,0.0,780.14,105.59,Returning,Net Banking,4.0
+ORD10851,2025-12-06,Keyboard,Electronics,Chennai,3,10130.57,20.0,24313.37,2952.93,Returning,UPI,3.5
+ORD10852,2025-09-27,Monitor,Electronics,Mumbai,4,11687.92,10.0,42076.51,13783.89,New,Cash,4.0
+ORD10853,2025-01-21,Yoga Mat,Sports,Pune,5,7892.85,10.0,35517.83,7670.23,Returning,Debit Card,4.6
+ORD10854,2025-06-19,Dumbbells,Sports,Kolkata,1,7976.36,5.0,7577.54,2390.23,New,UPI,3.7
+ORD10855,2025-03-31,Keyboard,Electronics,Bengaluru,7,6406.56,5.0,42603.62,17210.24,New,Cash,4.4
+ORD10856,2025-03-22,T-Shirt,Clothing,Jaipur,7,4111.14,0.0,28777.98,9750.39,Returning,UPI,3.3
+ORD10857,2025-10-31,Face Wash,Beauty,Bengaluru,5,1915.39,20.0,7661.56,2857.66,Returning,Credit Card,4.6
+ORD10858,2025-10-24,Yoga Mat,Sports,Jaipur,7,7071.15,15.0,42073.34,14377.9,Returning,Cash,3.5
+ORD10859,2025-07-10,Jacket,Clothing,Jaipur,3,682.56,0.0,2047.68,776.16,Returning,Net Banking,4.7
+ORD10860,2025-09-26,Desk,Home,Kolkata,6,9920.36,15.0,50593.84,20891.52,New,Debit Card,4.0
+ORD10861,2025-02-17,Sunscreen,Beauty,Jaipur,6,5137.8,10.0,27744.12,10494.18,Returning,Net Banking,5.0
+ORD10862,2025-03-23,Sunscreen,Beauty,Mumbai,4,5064.84,0.0,20259.36,3061.19,New,Net Banking,3.1
+ORD10863,2025-11-11,Shampoo,Beauty,Bengaluru,2,4026.97,10.0,7248.55,3058.0,Returning,Debit Card,2.8
+ORD10864,2025-06-14,Cookware Set,Home,,4,11636.84,0.0,46547.36,15957.85,Returning,UPI,3.5
+ORD10865,2025-07-19,Mouse,Electronics,Pune,7,2222.77,0.0,15559.39,4288.35,Returning,Cash,2.9
+ORD10866,2025-06-18,Running Shoes,Sports,Jaipur,7,1943.0,15.0,11560.85,3849.89,New,UPI,2.9
+ORD10867,2025-03-15,Running Shoes,Sports,Chennai,4,2111.55,5.0,8023.89,2240.19,Returning,Net Banking,4.5
+ORD10868,2025-10-29,Shampoo,Beauty,Ahmedabad,2,7953.55,20.0,12725.68,5544.21,Returning,Credit Card,4.0
+ORD10869,2025-10-04,Headphones,Electronics,Ahmedabad,6,11903.96,15.0,60710.2,14325.91,Returning,Cash,3.6
+ORD10870,2025-09-07,Webcam,Electronics,Kolkata,1,2940.38,20.0,2352.3,621.13,New,Cash,3.7
+ORD10871,2025-05-09,Face Wash,Beauty,Pune,2,10881.57,10.0,19586.83,4412.54,New,Debit Card,3.5
+ORD10872,2025-08-23,Mouse,Electronics,Ahmedabad,4,3451.61,20.0,11045.15,2902.72,Returning,Net Banking,5.0
+ORD10873,2025-12-14,Running Shoes,Sports,Pune,7,7827.61,5.0,52053.61,15901.95,New,Cash,3.4
+ORD10874,2025-08-26,Jacket,Clothing,Delhi,3,629.91,10.0,1700.76,568.82,Returning,Net Banking,2.9
+ORD10875,2025-06-30,Moisturizer,Beauty,Chennai,4,6023.5,10.0,21684.6,8137.72,Returning,UPI,4.6
+ORD10876,2025-04-09,Water Bottle,Sports,Mumbai,3,7906.65,20.0,18975.96,5407.72,New,Debit Card,3.8
+ORD10877,2025-07-10,T-Shirt,Clothing,Ahmedabad,4,6505.39,0.0,26021.56,11485.99,Returning,Net Banking,5.0
+ORD10878,2025-05-16,Jeans,Clothing,Mumbai,1,2968.35,10.0,2671.52,912.81,New,Net Banking,3.6
+ORD10879,2025-08-12,Cookware Set,Home,Chennai,5,9967.69,15.0,42362.68,9586.77,New,Debit Card,4.7
+ORD10880,2025-01-17,Pillow,Home,Bengaluru,5,11646.12,5.0,55319.07,22908.92,Returning,UPI,4.9
+ORD10881,2025-03-11,T-Shirt,Clothing,,3,5591.47,20.0,13419.53,5760.28,New,Credit Card,3.6
+ORD10882,2025-10-15,Pillow,Home,,2,7685.64,5.0,14602.72,3428.44,Returning,Debit Card,3.4
+ORD10883,2025-05-19,Water Bottle,Sports,Chennai,6,9516.4,0.0,57098.4,18199.22,Returning,Cash,4.6
+ORD10884,2025-06-08,T-Shirt,Clothing,Jaipur,2,3011.65,10.0,5420.97,1005.04,Returning,Net Banking,4.5
+ORD10885,2025-07-18,Mouse,Electronics,Pune,1,10393.74,10.0,9354.37,1316.04,New,UPI,2.9
+ORD10886,2025-06-09,Jacket,Clothing,Mumbai,1,3470.38,0.0,3470.38,465.64,Returning,Credit Card,3.1
+ORD10887,2025-10-04,T-Shirt,Clothing,,7,9343.6,0.0,65405.2,20246.46,New,Credit Card,2.0
+ORD10888,2025-03-31,Keyboard,Electronics,Mumbai,3,1478.38,0.0,4435.14,1608.94,Returning,Net Banking,4.5
+ORD10889,2025-10-04,Headphones,Electronics,Kolkata,1,3567.38,15.0,3032.27,755.51,New,UPI,3.8
+ORD10890,2025-03-18,Face Wash,Beauty,Pune,7,6473.4,20.0,36251.04,8797.99,Returning,Credit Card,3.9
+ORD10891,2025-05-16,Jacket,Clothing,Delhi,2,6370.33,10.0,11466.59,2805.03,New,Credit Card,2.6
+ORD10892,2025-08-03,Football,Sports,Delhi,3,10227.61,0.0,30682.83,10549.16,Returning,UPI,3.1
+ORD10893,2025-11-20,Jeans,Clothing,Kolkata,1,11954.11,10.0,10758.7,4615.07,Returning,Cash,3.6
+ORD10894,2025-03-26,Keyboard,Electronics,Mumbai,5,1420.45,20.0,5681.8,2163.05,New,Debit Card,3.5
+ORD10895,2025-08-03,Face Wash,Beauty,Mumbai,5,3365.95,15.0,14305.29,5708.41,Returning,Debit Card,4.1
+ORD10896,2025-01-24,Running Shoes,Sports,Kolkata,6,4387.54,5.0,25008.98,10231.5,New,Net Banking,4.5
+ORD10897,2025-01-28,Jeans,Clothing,Mumbai,2,5825.18,0.0,11650.36,1681.46,Returning,Debit Card,5.0
+ORD10898,2025-10-08,Webcam,Electronics,Pune,3,6002.83,20.0,14406.79,6417.22,New,Credit Card,4.0
+ORD10899,2025-09-20,Mouse,Electronics,Delhi,7,10295.91,20.0,57657.1,14494.24,New,Credit Card,4.9
+ORD10900,2025-05-18,Cookware Set,Home,Mumbai,6,9281.13,0.0,55686.78,7647.67,Returning,Net Banking,3.3
+ORD10901,2025-08-16,Sneakers,Clothing,Kolkata,1,373.39,20.0,298.71,98.93,Returning,Debit Card,2.7
+ORD10902,2025-05-19,Jeans,Clothing,Bengaluru,5,5542.01,0.0,27710.05,7649.57,Returning,UPI,3.7
+ORD10903,2025-04-12,Monitor,Electronics,Ahmedabad,6,7474.17,0.0,44845.02,9883.46,Returning,Cash,2.7
+ORD10904,2025-06-07,Chair,Home,Chennai,4,5605.69,15.0,19059.35,6581.84,New,Cash,4.0
+ORD10905,2025-04-24,Yoga Mat,Sports,Jaipur,5,1698.15,10.0,7641.68,2234.23,New,Credit Card,3.4
+ORD10906,2025-10-25,Chair,Home,Pune,1,4860.07,10.0,4374.06,788.89,Returning,Debit Card,2.4
+ORD10907,2025-05-31,Chair,Home,Mumbai,1,5028.12,20.0,4022.5,820.72,Returning,Debit Card,5.0
+ORD10908,2025-04-28,Headphones,Electronics,Bengaluru,1,2374.43,20.0,1899.54,348.02,New,UPI,3.6
+ORD10909,2025-07-15,T-Shirt,Clothing,Mumbai,2,9112.24,0.0,18224.48,2263.07,New,UPI,2.7
+ORD10910,2025-10-04,Hoodie,Clothing,Ahmedabad,7,3958.6,10.0,24939.18,8174.86,Returning,Cash,4.7
+ORD10911,2025-04-10,Sunscreen,Beauty,Mumbai,5,7129.5,15.0,30300.38,6164.91,Returning,Cash,3.4
+ORD10912,2025-12-09,Football,Sports,Bengaluru,6,6261.4,10.0,33811.56,8489.44,Returning,Cash,4.9
+ORD10913,2025-06-19,Water Bottle,Sports,Jaipur,3,10547.51,25.0,23731.9,5458.82,Returning,Credit Card,3.4
+ORD10914,2025-08-30,Dumbbells,Sports,Ahmedabad,7,1595.88,15.0,9495.49,1954.57,Returning,Debit Card,
+ORD10915,2025-12-16,Football,Sports,Ahmedabad,2,1504.02,0.0,3008.04,609.39,Returning,Net Banking,4.3
+ORD10916,2025-06-07,Water Bottle,Sports,Chennai,7,3708.79,0.0,25961.53,4094.24,New,Credit Card,4.5
+ORD10917,2025-03-14,Monitor,Electronics,Mumbai,1,5259.9,20.0,4207.92,1408.49,New,Cash,4.6
+ORD10918,2025-09-30,Keyboard,Electronics,Jaipur,1,3687.73,25.0,2765.8,648.17,New,UPI,3.9
+ORD10919,2025-01-03,Jeans,Clothing,Kolkata,1,9193.77,0.0,9193.77,3286.81,Returning,UPI,4.4
+ORD10920,2025-06-17,Lamp,Home,Pune,6,3056.4,0.0,18338.4,4654.15,New,Net Banking,4.6
+ORD10921,2025-12-24,Headphones,Electronics,Ahmedabad,2,1154.58,15.0,1962.79,396.7,Returning,UPI,4.2
+ORD10922,2025-06-01,Yoga Mat,Sports,Kolkata,4,5053.53,0.0,20214.12,3819.86,Returning,Cash,3.9
+ORD10923,2025-09-07,Pillow,Home,Bengaluru,4,9314.54,0.0,37258.16,11600.66,Returning,Debit Card,2.8
+ORD10924,2025-07-11,Pillow,Home,Ahmedabad,6,10229.16,20.0,49099.97,13852.2,Returning,Net Banking,4.5
+ORD10925,2025-03-20,Mouse,Electronics,Chennai,3,8840.14,20.0,21216.34,7209.94,Returning,Debit Card,4.0
+ORD10926,2025-04-26,Sneakers,Clothing,Pune,1,6760.96,20.0,5408.77,2132.23,New,Cash,3.7
+ORD10927,2025-07-11,Headphones,Electronics,Jaipur,3,8731.67,15.0,22265.76,8105.39,Returning,Net Banking,5.0
+ORD10928,2025-02-08,Dumbbells,Sports,Jaipur,3,8224.47,5.0,23439.74,3492.4,Returning,Net Banking,2.9
+ORD10929,2025-06-01,Chair,Home,Pune,6,2927.24,20.0,14050.75,4890.22,New,Cash,5.0
+ORD10930,2025-06-01,Perfume,Beauty,Bengaluru,6,6676.49,5.0,38055.99,4883.7,Returning,UPI,4.0
+ORD10931,2025-11-01,Sneakers,Clothing,Jaipur,1,9281.72,5.0,8817.63,3265.28,Returning,UPI,4.3
+ORD10932,2025-02-15,Hoodie,Clothing,Delhi,6,3907.88,20.0,18757.82,3965.15,New,Debit Card,3.7
+ORD10933,2025-11-04,Jeans,Clothing,Kolkata,1,7899.58,15.0,6714.64,1749.92,Returning,Cash,2.7
+ORD10934,2025-05-30,Perfume,Beauty,Chennai,5,5855.54,20.0,23422.16,5153.65,Returning,Cash,3.9
+ORD10935,2025-08-26,Face Wash,Beauty,Jaipur,3,6112.43,0.0,18337.29,4354.99,Returning,Cash,4.3
+ORD10936,2025-07-23,Keyboard,Electronics,Bengaluru,3,1217.15,25.0,2738.59,593.65,New,UPI,4.5
+ORD10937,2025-04-20,Football,Sports,Jaipur,4,8044.67,10.0,28960.81,4377.99,New,UPI,3.8
+ORD10938,2025-12-06,Headphones,Electronics,Kolkata,3,10408.39,15.0,26541.39,7008.39,Returning,UPI,2.2
+ORD10939,2025-03-23,Water Bottle,Sports,Chennai,6,1825.96,20.0,8764.61,3747.83,Returning,Debit Card,2.8
+ORD10940,2025-01-14,Webcam,Electronics,Chennai,7,4488.35,5.0,29847.53,10763.84,Returning,Cash,5.0
+ORD10941,2025-10-01,Jacket,Clothing,Bengaluru,6,726.71,15.0,3706.22,801.61,Returning,UPI,3.1
+ORD10942,2025-08-15,Dumbbells,Sports,Kolkata,4,501.14,10.0,1804.1,517.7,New,Net Banking,5.0
+ORD10943,2025-11-22,Headphones,Electronics,Ahmedabad,4,11877.45,15.0,40383.33,10862.22,Returning,Credit Card,3.3
+ORD10944,2025-06-17,Sneakers,Clothing,Bengaluru,4,5997.64,20.0,19192.45,4858.16,Returning,Cash,3.9
+ORD10945,2025-01-07,Jacket,Clothing,Pune,6,4362.9,15.0,22250.79,7203.3,Returning,Cash,4.5
+ORD10946,2025-01-08,Sneakers,Clothing,Chennai,4,3407.29,0.0,13629.16,2652.43,Returning,UPI,3.3
+ORD10947,2025-06-08,Shampoo,Beauty,Bengaluru,4,11763.15,0.0,47052.6,9939.08,Returning,Net Banking,5.0
+ORD10948,2025-04-02,Yoga Mat,Sports,Chennai,3,3139.17,25.0,7063.13,1513.5,New,Net Banking,4.1
+ORD10949,2025-12-03,Yoga Mat,Sports,Bengaluru,3,8749.64,25.0,19686.69,4211.92,Returning,Net Banking,4.4
+ORD10950,2025-02-13,Sneakers,Clothing,Chennai,4,3512.53,25.0,10537.59,1645.78,,UPI,3.8
+ORD10951,2025-11-18,Lamp,Home,Jaipur,5,985.3,0.0,4926.5,1248.97,Returning,Credit Card,4.5
+ORD10952,2025-03-21,Hoodie,Clothing,Jaipur,4,8246.83,5.0,31337.95,4101.08,New,Credit Card,5.0
+ORD10953,2025-02-13,T-Shirt,Clothing,Jaipur,6,169.33,15.0,863.58,354.64,Returning,Debit Card,3.9
+ORD10954,2025-04-11,Monitor,Electronics,Bengaluru,6,8157.62,15.0,41603.86,10045.4,New,Net Banking,5.0
+ORD10955,2025-02-22,Water Bottle,Sports,Kolkata,4,3116.96,0.0,12467.84,2660.81,New,Cash,3.5
+ORD10956,2025-05-27,Football,Sports,Delhi,7,8991.34,10.0,56645.44,16569.77,New,Cash,4.6
+ORD10957,2025-05-01,Face Wash,Beauty,Delhi,2,9271.54,0.0,18543.08,6580.78,Returning,Debit Card,4.4
+ORD10958,2025-07-13,Cookware Set,Home,Chennai,7,8730.67,10.0,55003.22,14767.68,Returning,Net Banking,3.1
+ORD10959,2025-07-16,Lamp,Home,Chennai,3,440.13,0.0,1320.39,435.24,Returning,Net Banking,4.2
+ORD10960,2025-01-01,Desk,Home,Kolkata,4,8489.28,0.0,33957.12,5093.2,Returning,Net Banking,4.0
+ORD10961,2025-02-15,Cookware Set,Home,Pune,2,11883.23,0.0,23766.46,7896.61,Returning,Net Banking,3.3
+ORD10962,2025-03-01,Sneakers,Clothing,Pune,4,3025.11,20.0,9680.35,3794.86,Returning,Cash,4.3
+ORD10963,2025-03-13,Headphones,Electronics,Jaipur,3,3399.73,15.0,8669.31,2252.21,Returning,UPI,4.1
+ORD10964,2025-02-04,Webcam,Electronics,Delhi,5,9790.29,20.0,39161.16,12505.04,Returning,Credit Card,3.9
+ORD10965,2025-04-25,Yoga Mat,Sports,Ahmedabad,1,2050.7,10.0,1845.63,772.13,New,Cash,3.9
+ORD10966,2025-07-20,Pillow,Home,Mumbai,6,7977.92,10.0,43080.77,11356.18,New,Credit Card,3.9
+ORD10967,2025-04-23,Running Shoes,Sports,Kolkata,7,9097.06,5.0,60495.45,16485.66,Returning,UPI,3.7
+ORD10968,2025-05-01,Keyboard,Electronics,Kolkata,4,590.35,10.0,2125.26,834.9,Returning,Net Banking,4.1
+ORD10969,2025-06-21,Desk,Home,Mumbai,4,6712.08,5.0,25505.9,6447.37,Returning,Debit Card,3.5
+ORD10970,2025-07-20,Headphones,Electronics,Delhi,5,6974.15,15.0,29640.14,7788.59,New,Net Banking,5.0
+ORD10971,2025-05-01,Hoodie,Clothing,Kolkata,2,3745.8,20.0,5993.28,1166.94,Returning,Credit Card,2.9
+ORD10972,2025-03-22,Keyboard,Electronics,Jaipur,6,10534.68,20.0,50566.46,16721.41,Returning,Credit Card,3.5
+ORD10973,2025-05-30,Keyboard,Electronics,Pune,2,2078.58,0.0,4157.16,1529.46,Returning,Credit Card,
+ORD10974,2025-01-09,Football,Sports,Ahmedabad,5,4465.71,10.0,20095.7,2734.97,Returning,Credit Card,5.0
+ORD10975,2025-06-29,Sneakers,Clothing,Kolkata,3,10206.72,0.0,30620.16,8108.16,Returning,Debit Card,2.9
+ORD10976,2025-12-10,Desk,Home,Chennai,6,2409.12,0.0,14454.72,6375.16,Returning,Credit Card,4.3
+ORD10977,2025-05-26,Jacket,Clothing,Jaipur,6,9883.28,15.0,50404.73,9030.77,Returning,Net Banking,4.2
+ORD10978,2025-02-09,Jacket,Clothing,Delhi,2,1086.97,10.0,1956.55,753.41,Returning,Credit Card,4.3
+ORD10979,2025-09-16,Cookware Set,Home,Mumbai,5,5947.36,15.0,25276.28,4817.86,Returning,Debit Card,5.0
+ORD10980,2025-02-16,Keyboard,Electronics,Mumbai,4,1042.67,0.0,4170.68,906.27,Returning,Net Banking,5.0
+ORD10981,2025-03-12,Water Bottle,Sports,Delhi,3,8183.16,25.0,18412.11,2398.94,Returning,Debit Card,3.6
+ORD10982,2025-02-23,Shampoo,Beauty,Ahmedabad,5,9518.63,25.0,35694.86,4688.84,Returning,UPI,4.2
+ORD10983,2025-11-19,Perfume,Beauty,Delhi,7,10220.82,10.0,64391.17,23145.05,Returning,UPI,2.5
+ORD10984,2025-12-25,Hoodie,Clothing,Kolkata,1,11777.96,20.0,9422.37,1856.88,New,Debit Card,4.1
+ORD10985,2025-07-27,Monitor,Electronics,Bengaluru,7,8113.39,0.0,56793.73,19618.7,Returning,Cash,3.4
+ORD10986,2025-08-14,Dumbbells,Sports,Bengaluru,6,9263.38,15.0,47243.24,11450.09,Returning,Net Banking,3.9
+ORD10987,2025-08-24,Sneakers,Clothing,Delhi,4,6143.24,20.0,19658.37,4968.53,New,UPI,2.7
+ORD10988,2025-08-11,Monitor,Electronics,Mumbai,5,10965.93,20.0,43863.72,18949.16,New,Debit Card,4.3
+ORD10989,2025-07-18,Jeans,Clothing,Bengaluru,3,7778.54,20.0,18668.5,8368.9,New,Credit Card,2.6
+ORD10990,2025-12-27,Shampoo,Beauty,Mumbai,1,10620.08,10.0,9558.07,4118.93,Returning,Debit Card,4.1
+ORD10991,2025-09-25,Chair,Home,Kolkata,5,2940.11,20.0,11760.44,4795.66,Returning,Debit Card,3.0
+ORD10992,2025-02-02,Sunscreen,Beauty,Jaipur,6,6036.34,15.0,30785.33,11235.87,Returning,Credit Card,3.3
+ORD10993,2025-05-24,Shampoo,Beauty,Jaipur,2,8798.35,0.0,17596.7,2651.91,Returning,UPI,4.9
+ORD10994,2025-12-22,Headphones,Electronics,Kolkata,6,2552.25,0.0,15313.5,4270.19,Returning,UPI,4.5
+ORD10995,2025-05-28,Dumbbells,Sports,Bengaluru,6,2654.38,15.0,13537.34,2531.83,Returning,Debit Card,4.9
+ORD10996,2025-03-16,Sneakers,Clothing,Jaipur,6,11739.81,10.0,63394.97,10989.97,Returning,Credit Card,5.0
+ORD10997,2025-11-13,Desk,Home,Ahmedabad,3,5300.13,10.0,14310.35,2968.95,,Credit Card,3.4
+ORD10998,2025-08-16,Webcam,Electronics,Jaipur,3,2304.51,20.0,5530.82,1774.52,New,UPI,5.0
+ORD10999,2025-07-25,Yoga Mat,Sports,Ahmedabad,3,4077.85,15.0,10398.52,1714.99,Returning,UPI,2.8
+ORD11000,2025-06-03,Sneakers,Clothing,Kolkata,6,4858.91,5.0,27695.79,5681.06,New,UPI,4.6
+ORD11001,2025-02-15,Webcam,Electronics,Ahmedabad,7,7533.56,10.0,47461.43,9718.2,Returning,Credit Card,3.6
+ORD11002,2025-05-21,Hoodie,Clothing,Ahmedabad,3,11087.72,10.0,29936.84,4564.78,Returning,UPI,3.3
+ORD11003,2025-06-09,Headphones,Electronics,Mumbai,7,11841.09,15.0,70454.49,17785.61,,Credit Card,4.5
+ORD11004,2025-12-06,Webcam,Electronics,Chennai,4,7872.63,10.0,28341.47,7810.07,Returning,Credit Card,4.8
+ORD11005,2025-04-23,Chair,Home,,3,8444.08,10.0,22799.02,3562.26,Returning,Credit Card,4.7
+ORD11006,2025-02-24,Jeans,Clothing,Pune,1,3963.68,15.0,3369.13,1010.83,Returning,UPI,4.2
+ORD11007,2025-06-06,Dumbbells,Sports,Delhi,5,10307.33,15.0,43806.15,7980.68,Returning,UPI,4.1
+ORD11008,2025-12-30,Sneakers,Clothing,Pune,5,2730.91,20.0,10923.64,4721.53,New,Net Banking,4.4
+ORD11009,2025-06-26,Shampoo,Beauty,Chennai,7,1410.61,0.0,9874.27,4439.22,Returning,Cash,4.2
+ORD11010,2025-05-19,Jacket,Clothing,Pune,6,11683.08,15.0,59583.71,16425.05,Returning,UPI,4.4
+ORD11011,2025-09-01,Lamp,Home,Jaipur,1,10390.04,10.0,9351.04,3980.81,Returning,Credit Card,4.2
+ORD11012,2025-08-25,Cookware Set,Home,Mumbai,4,3748.19,0.0,14992.76,1915.19,Returning,Credit Card,4.7
+ORD11013,2025-04-20,Chair,Home,Chennai,6,8150.77,15.0,41568.93,18630.55,New,Net Banking,2.7
+ORD11014,2025-12-20,Yoga Mat,Sports,Bengaluru,4,5684.17,15.0,19326.18,4116.68,Returning,Net Banking,3.9
+ORD11015,2025-08-05,Jacket,Clothing,Bengaluru,4,3979.07,10.0,14324.65,5295.58,Returning,Cash,2.9
+ORD11016,2025-01-22,Mouse,Electronics,Pune,6,3548.27,15.0,18096.18,2365.31,New,UPI,4.2
+ORD11017,2025-05-29,Shampoo,Beauty,Mumbai,5,1761.93,5.0,8369.17,2712.37,Returning,Debit Card,5.0
+ORD11018,2025-12-03,Water Bottle,Sports,Bengaluru,5,6659.42,0.0,33297.1,14683.9,Returning,Debit Card,3.6
+ORD11019,2025-05-24,Headphones,Electronics,Kolkata,4,5442.17,5.0,20680.25,9122.29,Returning,Cash,4.1
+ORD11020,2025-07-27,Jeans,Clothing,Ahmedabad,2,6219.41,10.0,11194.94,2993.38,New,Net Banking,4.6
+ORD11021,2025-08-12,Football,Sports,Bengaluru,4,2701.98,15.0,9186.73,1142.69,Returning,Credit Card,2.3
+ORD11022,2025-09-15,Shampoo,Beauty,Ahmedabad,7,11272.54,20.0,63126.22,7996.5,New,Debit Card,3.6
+ORD11023,2025-11-15,Running Shoes,Sports,Chennai,5,7717.31,15.0,32798.57,11108.87,Returning,Credit Card,4.3
+ORD11024,2025-02-24,Chair,Home,Jaipur,5,10810.27,0.0,54051.35,15713.15,Returning,Credit Card,1.7
+ORD11025,2025-07-08,Pillow,Home,Pune,1,1444.86,5.0,1372.62,572.18,New,Credit Card,3.2
+ORD11026,2025-07-14,Hoodie,Clothing,Pune,7,7530.78,0.0,52715.46,14638.12,New,Cash,4.9
+ORD11027,2025-02-25,Football,Sports,Jaipur,2,10216.12,15.0,17367.4,4378.3,Returning,Debit Card,4.8
+ORD11028,2025-09-03,Hoodie,Clothing,Delhi,7,4071.41,0.0,28499.87,10463.72,New,Cash,4.3
+ORD11029,2025-02-13,Shampoo,Beauty,Chennai,4,2462.45,10.0,8864.82,2198.5,Returning,Cash,4.7
+ORD11030,2025-06-16,Jeans,Clothing,Mumbai,7,3290.5,15.0,19578.47,2997.49,Returning,Credit Card,4.2
+ORD11031,2025-05-01,Chair,Home,Delhi,7,3384.26,15.0,20136.35,9055.01,Returning,Net Banking,4.4
+ORD11032,2025-02-26,Shampoo,Beauty,Mumbai,6,5449.31,5.0,31061.07,11630.88,New,UPI,3.7
+ORD11033,2025-10-28,Chair,Home,Mumbai,7,4012.67,5.0,26684.26,10159.41,New,Net Banking,4.1
+ORD11034,2025-03-31,Dumbbells,Sports,Delhi,5,3364.6,15.0,14299.55,5850.2,New,UPI,3.5
+ORD11035,2025-04-04,Jeans,Clothing,Jaipur,6,7834.87,10.0,42308.3,16719.67,Returning,Credit Card,5.0
+ORD11036,2025-11-08,Pillow,Home,Chennai,2,778.43,0.0,1556.86,379.02,Returning,Net Banking,5.0
+ORD11037,2025-11-17,Jeans,Clothing,Chennai,1,4183.31,20.0,3346.65,1392.58,Returning,Cash,5.0
+ORD11038,2025-01-13,Sneakers,Clothing,Pune,4,8323.56,10.0,29964.82,6181.28,New,Credit Card,3.7
+ORD11039,2025-04-12,Hoodie,Clothing,Bengaluru,6,2233.82,10.0,12062.63,1897.24,New,Net Banking,3.2
+ORD11040,2025-09-16,Webcam,Electronics,Ahmedabad,6,2768.0,0.0,16608.0,2395.31,New,UPI,5.0
+ORD11041,2025-10-12,Webcam,Electronics,Chennai,4,2527.9,5.0,9606.02,2229.96,Returning,Cash,4.4
+ORD11042,2025-12-31,Lamp,Home,Jaipur,4,160.97,5.0,611.69,235.41,New,Debit Card,4.3
+ORD11043,2025-07-22,Desk,Home,Ahmedabad,5,5764.15,5.0,27379.71,11550.19,New,Credit Card,3.5
+ORD11044,2025-01-03,Chair,Home,Jaipur,7,611.66,10.0,3853.46,1439.0,Returning,Net Banking,4.3
+ORD11045,2025-11-15,Webcam,Electronics,Jaipur,6,3384.34,10.0,18275.44,2422.49,Returning,Cash,3.1
+ORD11046,2025-02-28,Sneakers,Clothing,Pune,1,11938.42,20.0,9550.74,1264.77,New,UPI,4.5
+ORD11047,2025-02-14,Keyboard,Electronics,Kolkata,5,11033.0,20.0,44132.0,14297.3,Returning,UPI,5.0
+ORD11048,2025-09-04,Sunscreen,Beauty,Jaipur,3,2698.65,0.0,8095.95,2772.77,New,UPI,5.0
+ORD11049,2025-08-09,Running Shoes,Sports,Mumbai,6,3823.53,0.0,22941.18,6462.45,New,Debit Card,4.6
+ORD11050,2025-01-22,Jacket,Clothing,Mumbai,4,5644.9,15.0,19192.66,6789.27,New,Debit Card,2.9
+ORD11051,2025-03-03,Desk,Home,Pune,7,10156.3,25.0,53320.58,6756.32,New,Cash,4.2
+ORD11052,2025-08-04,Headphones,Electronics,Ahmedabad,4,9661.35,20.0,30916.32,11655.36,Returning,Cash,5.0
+ORD11053,2025-04-04,Jacket,Clothing,Mumbai,5,1645.96,0.0,8229.8,2700.88,Returning,UPI,3.3
+ORD11054,2025-09-07,Keyboard,Electronics,Delhi,1,1624.72,5.0,1543.48,475.87,Returning,Debit Card,4.0
+ORD11055,2025-05-31,Hoodie,Clothing,Jaipur,7,5088.28,0.0,35617.96,14558.09,New,Cash,5.0
+ORD11056,2025-08-03,Perfume,Beauty,Delhi,2,10460.63,20.0,16737.01,5417.23,Returning,Net Banking,4.5
+ORD11057,2025-06-23,Running Shoes,Sports,Delhi,3,10602.71,10.0,28627.32,4788.75,Returning,Credit Card,5.0
+ORD11058,2025-05-14,Headphones,Electronics,Bengaluru,6,1422.29,10.0,7680.37,3100.42,New,UPI,3.4
+ORD11059,2025-05-05,Cookware Set,Home,Pune,7,6955.42,10.0,43819.15,11273.47,Returning,UPI,3.2
+ORD11060,2025-09-12,Moisturizer,Beauty,Pune,4,1994.75,5.0,7580.05,2393.85,Returning,Credit Card,5.0
+ORD11061,2025-07-07,Football,Sports,Chennai,4,8280.63,10.0,29810.27,11736.99,Returning,Debit Card,3.0
+ORD11062,2025-08-05,Cookware Set,Home,Bengaluru,1,11009.73,0.0,11009.73,4909.56,New,Credit Card,3.8
+ORD11063,2025-07-30,Hoodie,Clothing,Delhi,7,5539.02,10.0,34895.83,12555.4,Returning,UPI,3.9
+ORD11064,2025-03-17,Lamp,Home,Pune,1,1134.53,15.0,964.35,414.28,Returning,Credit Card,4.8
+ORD11065,2025-11-30,Jeans,Clothing,Mumbai,1,7014.16,15.0,5962.04,1941.64,Returning,Credit Card,4.5
+ORD11066,2025-07-25,Running Shoes,Sports,Chennai,4,4990.92,,18965.5,3463.68,Returning,Debit Card,4.4
+ORD11067,2025-09-20,Jacket,Clothing,Mumbai,1,9759.15,20.0,7807.32,1659.09,Returning,UPI,3.7
+ORD11068,2025-11-18,Moisturizer,Beauty,Delhi,2,4183.08,15.0,7111.24,976.82,Returning,Cash,5.0
+ORD11069,2025-12-04,Mouse,Electronics,Kolkata,5,10517.53,0.0,52587.65,16254.05,Returning,Debit Card,5.0
+ORD11070,2025-09-01,Hoodie,Clothing,Pune,5,3393.35,0.0,16966.75,3672.04,Returning,Credit Card,4.6
+ORD11071,2025-10-15,Dumbbells,Sports,Jaipur,3,2016.58,,5444.77,1254.68,New,Net Banking,4.1
+ORD11072,2025-06-22,Pillow,Home,Kolkata,6,3781.79,5.0,21556.2,8156.32,New,Cash,3.0
+ORD11073,2025-09-27,Sneakers,Clothing,Delhi,5,563.75,0.0,2818.75,986.05,New,UPI,3.5
+ORD11074,2025-04-28,Water Bottle,Sports,Chennai,2,3482.76,0.0,6965.52,1916.61,New,UPI,3.8
+ORD11075,2025-09-17,Dumbbells,Sports,Chennai,5,7972.39,0.0,39861.95,7458.29,Returning,UPI,3.6
+ORD11076,2025-02-01,Jeans,Clothing,Mumbai,5,1836.05,10.0,8262.22,2458.85,New,Debit Card,4.0
+ORD11077,2025-11-30,Desk,Home,Bengaluru,6,1469.67,10.0,7936.22,2974.85,Returning,Credit Card,5.0
+ORD11078,2025-03-31,Desk,Home,Bengaluru,2,1718.77,0.0,3437.54,419.92,Returning,Credit Card,5.0
+ORD11079,2025-08-28,Desk,Home,Kolkata,2,1068.99,15.0,1817.28,748.46,Returning,Debit Card,3.9
+ORD11080,2025-01-05,Sneakers,Clothing,Jaipur,3,10514.43,5.0,29966.13,4032.14,New,Debit Card,3.0
+ORD11081,2025-02-26,Sneakers,Clothing,Mumbai,3,11337.76,5.0,32312.62,5913.69,Returning,UPI,5.0
+ORD11082,2025-12-27,Dumbbells,Sports,Delhi,7,701.75,0.0,4912.25,850.63,Returning,UPI,4.0
+ORD11083,2025-11-01,Running Shoes,Sports,Kolkata,6,9156.85,15.0,46699.94,8764.51,Returning,Cash,2.6
+ORD11084,2025-03-23,Dumbbells,Sports,Jaipur,4,8885.25,25.0,26655.75,10163.93,New,Net Banking,4.6
+ORD11085,2025-02-17,Football,Sports,Bengaluru,4,11963.38,10.0,43068.17,10390.1,Returning,Net Banking,4.8
+ORD11086,2025-10-25,Face Wash,Beauty,Kolkata,7,4272.27,0.0,29905.89,5989.33,New,Net Banking,2.1
+ORD11087,2025-12-28,Moisturizer,Beauty,Ahmedabad,4,3533.28,5.0,13426.46,2737.97,Returning,Debit Card,3.3
+ORD11088,2025-03-03,Perfume,Beauty,Mumbai,2,5519.02,0.0,11038.04,3977.93,Returning,Net Banking,3.9
+ORD11089,2025-08-31,Desk,Home,Jaipur,1,10300.42,20.0,8240.34,3215.63,New,Net Banking,4.6
+ORD11090,2025-04-14,Sneakers,Clothing,Kolkata,3,8783.83,0.0,26351.49,9004.82,Returning,Net Banking,3.6
+ORD11091,2025-09-29,T-Shirt,Clothing,Jaipur,5,5738.74,25.0,21520.28,6276.42,New,UPI,3.3
+ORD11092,2025-06-02,Pillow,Home,Jaipur,4,3048.07,10.0,10973.05,2860.15,Returning,UPI,4.6
+ORD11093,2025-02-15,Jeans,Clothing,Ahmedabad,3,8765.14,10.0,23665.88,4113.28,Returning,Debit Card,3.6
+ORD11094,2025-04-29,Sneakers,Clothing,Chennai,4,10276.14,20.0,32883.65,6452.39,New,Debit Card,4.4
+ORD11095,2025-07-16,Cookware Set,Home,Kolkata,7,4889.42,0.0,34225.94,7764.85,New,Net Banking,3.1
+ORD11096,2025-10-19,Jacket,Clothing,Chennai,7,8072.74,15.0,48032.8,17438.24,New,Credit Card,2.9
+ORD11097,2025-01-08,Headphones,Electronics,Jaipur,2,4892.51,0.0,9785.02,2856.93,Returning,Net Banking,4.6
+ORD11098,2025-12-16,Sunscreen,Beauty,Jaipur,1,5820.15,20.0,4656.12,1579.85,Returning,Net Banking,4.2
+ORD11099,2025-08-26,Yoga Mat,Sports,Mumbai,2,6370.19,10.0,11466.34,4270.91,New,Net Banking,4.7
+ORD11100,2025-11-16,Mouse,Electronics,Jaipur,6,9342.35,0.0,56054.1,25034.83,Returning,UPI,3.6
+ORD11101,2025-12-06,Headphones,Electronics,Ahmedabad,4,11733.45,20.0,37547.04,12690.06,New,Credit Card,3.4
+ORD11102,2025-02-26,Sneakers,Clothing,Jaipur,7,5415.74,0.0,37910.18,13855.47,Returning,Credit Card,5.0
+ORD11103,2025-02-04,Moisturizer,Beauty,Bengaluru,5,4206.43,0.0,21032.15,5495.12,Returning,Cash,2.8
+ORD11104,2025-10-11,Moisturizer,Beauty,Chennai,4,4577.05,15.0,15561.97,6682.94,New,Cash,5.0
+ORD11105,2025-03-10,Headphones,Electronics,Kolkata,2,1736.59,10.0,3125.86,1127.59,Returning,Debit Card,5.0
+ORD11106,2025-02-24,Perfume,Beauty,Delhi,3,3668.72,20.0,8804.93,3832.14,New,UPI,4.7
+ORD11107,2025-06-21,Webcam,Electronics,Pune,2,1174.4,10.0,2113.92,503.81,Returning,Debit Card,3.4
+ORD11108,2025-11-30,Hoodie,Clothing,Bengaluru,4,5220.55,10.0,18793.98,4933.37,Returning,Cash,3.3
+ORD11109,2025-10-18,Yoga Mat,Sports,Chennai,2,2133.18,5.0,4053.04,1372.49,Returning,Debit Card,3.8
+ORD11110,2025-07-09,Keyboard,Electronics,Pune,3,4254.92,0.0,12764.76,5123.51,Returning,Credit Card,3.0
+ORD11111,2025-03-13,Webcam,Electronics,Mumbai,1,9553.9,25.0,7165.42,959.35,Returning,Debit Card,3.2
+ORD11112,2025-05-03,Jacket,Clothing,Chennai,6,3064.24,0.0,18385.44,4727.82,New,Cash,4.5
+ORD11113,2025-09-09,Lamp,Home,Ahmedabad,7,7400.95,10.0,46625.98,10532.46,Returning,Debit Card,4.5
+ORD11114,2025-02-27,Yoga Mat,Sports,Pune,4,10829.0,5.0,41150.2,11302.1,New,Net Banking,3.2
+ORD11115,2025-07-11,Dumbbells,Sports,Jaipur,4,6868.11,5.0,26098.82,4798.11,Returning,Credit Card,4.5
+ORD11116,2025-01-05,Webcam,Electronics,Bengaluru,7,2446.44,10.0,15412.57,2376.53,New,Cash,4.4
+ORD11117,2025-04-29,Headphones,Electronics,Ahmedabad,4,4235.48,15.0,14400.63,4661.56,Returning,Net Banking,5.0
+ORD11118,2025-04-01,Perfume,Beauty,Ahmedabad,5,7145.88,15.0,30369.99,6751.0,Returning,Credit Card,4.5
+ORD11119,2025-09-06,Sneakers,Clothing,Pune,3,6153.34,20.0,14768.02,5525.26,Returning,Credit Card,4.8
+ORD11120,2025-11-30,Water Bottle,Sports,Delhi,4,1911.15,5.0,7262.37,1705.84,Returning,UPI,4.4
+ORD11121,2025-02-23,Cookware Set,Home,Bengaluru,4,5444.54,10.0,19600.34,6238.37,Returning,Credit Card,4.8
+ORD11122,2025-10-19,Keyboard,Electronics,Chennai,5,6585.34,0.0,32926.7,14743.33,New,UPI,3.0
+ORD11123,2025-08-28,Perfume,Beauty,Ahmedabad,5,3317.89,15.0,14101.03,1899.07,Returning,Cash,3.9
+ORD11124,2025-12-20,Headphones,Electronics,Jaipur,4,7407.48,5.0,28148.42,4599.85,Returning,UPI,4.0
+ORD11125,2025-11-29,Jeans,Clothing,Mumbai,1,981.4,10.0,883.26,312.7,Returning,Cash,3.8
+ORD11126,2025-02-06,Chair,Home,Pune,7,4138.79,0.0,28971.53,3498.03,New,Debit Card,4.4
+ORD11127,2025-09-29,Lamp,Home,Jaipur,7,9680.68,20.0,54211.81,18721.93,Returning,Net Banking,4.5
+ORD11128,2025-08-05,Face Wash,Beauty,Ahmedabad,2,3222.52,20.0,5156.03,1539.49,New,Credit Card,4.3
+ORD11129,2025-02-11,Lamp,Home,Jaipur,3,7321.35,20.0,17571.24,2971.02,Returning,Credit Card,3.9
+ORD11130,2025-04-04,Yoga Mat,Sports,Kolkata,7,5008.85,0.0,35061.95,12253.56,New,Credit Card,3.4
+ORD11131,2025-12-05,Dumbbells,Sports,Ahmedabad,3,3900.05,25.0,8775.11,2644.13,New,Debit Card,4.9
+ORD11132,2025-07-18,Lamp,Home,Kolkata,6,11006.16,0.0,66036.96,15212.03,New,Credit Card,4.3
+ORD11133,2025-05-04,Headphones,Electronics,Chennai,6,4217.65,5.0,24040.6,9783.22,New,UPI,3.2
+ORD11134,2025-04-27,Perfume,Beauty,Mumbai,7,2954.61,0.0,20682.27,6424.42,Returning,Net Banking,3.8
+ORD11135,2025-11-02,Yoga Mat,Sports,Chennai,1,10925.22,5.0,10378.96,3610.79,Returning,Cash,2.6
+ORD11136,2025-04-14,T-Shirt,Clothing,Pune,4,8989.44,10.0,32361.98,7335.31,Returning,UPI,4.0
+ORD11137,2025-02-27,T-Shirt,Clothing,Jaipur,4,8229.33,0.0,32917.32,13335.8,Returning,Cash,3.8
+ORD11138,2025-07-29,T-Shirt,Clothing,Mumbai,6,736.99,5.0,4200.84,1567.75,New,Credit Card,3.5
+ORD11139,2025-12-29,Mouse,Electronics,Mumbai,2,1704.78,15.0,2898.13,623.81,New,UPI,5.0
+ORD11140,2025-03-08,Perfume,Beauty,Bengaluru,3,7714.33,20.0,18514.39,7376.98,Returning,Debit Card,3.1
+ORD11141,2025-04-04,Sneakers,Clothing,Mumbai,2,2631.78,15.0,4474.03,1390.23,Returning,Cash,4.6
+ORD11142,2025-06-21,Sunscreen,Beauty,Pune,6,2823.81,10.0,15248.57,3274.62,Returning,UPI,5.0
+ORD11143,2025-03-14,Face Wash,Beauty,Pune,7,9382.79,0.0,65679.53,12964.84,New,Credit Card,4.9
+ORD11144,2025-08-26,Shampoo,Beauty,Mumbai,1,3538.21,20.0,2830.57,1185.13,Returning,Net Banking,4.0
+ORD11145,2025-04-03,T-Shirt,Clothing,Kolkata,2,998.31,0.0,1996.62,337.11,New,Credit Card,3.1
+ORD11146,2025-02-16,Sneakers,Clothing,Mumbai,3,581.72,5.0,1657.9,349.96,Returning,UPI,2.9
+ORD11147,2025-04-06,Sunscreen,Beauty,Chennai,7,5401.66,0.0,37811.62,12781.57,New,Debit Card,3.7
+ORD11148,2025-12-06,Perfume,Beauty,Mumbai,4,7462.97,15.0,25374.1,5022.68,Returning,Cash,3.5
+ORD11149,2025-12-08,Chair,Home,Chennai,2,10446.29,5.0,19847.95,4161.35,Returning,Net Banking,3.4
+ORD11150,2025-07-04,Running Shoes,Sports,Mumbai,3,1463.03,15.0,3730.73,939.05,Returning,Cash,3.7
+ORD11151,2025-05-27,Mouse,Electronics,Jaipur,5,2480.57,5.0,11782.71,3130.68,New,UPI,3.9
+ORD11152,2025-10-27,Football,Sports,Delhi,3,6428.14,10.0,17355.98,3602.2,Returning,Net Banking,4.4
+ORD11153,2025-03-12,Webcam,Electronics,Chennai,1,4464.68,10.0,4018.21,483.17,,Cash,3.0
+ORD11154,2025-08-27,Monitor,Electronics,Chennai,6,5868.07,0.0,35208.42,9121.72,Returning,Cash,3.5
+ORD11155,2025-09-06,Desk,Home,Delhi,3,11100.88,10.0,29972.38,5488.64,New,Net Banking,3.9
+ORD11156,2025-09-17,Mouse,Electronics,Bengaluru,2,6606.97,10.0,11892.55,2430.71,New,Cash,3.8
+ORD11157,2025-03-21,Monitor,Electronics,Bengaluru,6,5069.18,10.0,27373.57,4587.35,Returning,Credit Card,5.0
+ORD11158,2025-09-19,Keyboard,Electronics,Delhi,6,11874.86,0.0,71249.16,9619.12,New,Debit Card,4.2
+ORD11159,2025-08-12,T-Shirt,Clothing,Pune,2,922.81,15.0,1568.78,605.99,New,Debit Card,2.7
+ORD11160,2025-11-16,Sunscreen,Beauty,Kolkata,1,11195.54,5.0,10635.76,4205.36,Returning,Debit Card,4.3
+ORD11161,2025-03-05,Headphones,Electronics,Ahmedabad,1,6094.69,0.0,6094.69,1563.31,Returning,Cash,4.4
+ORD11162,2025-08-12,Lamp,Home,Chennai,6,6119.51,0.0,36717.06,11078.74,Returning,Cash,3.9
+ORD11163,2025-10-30,Sunscreen,Beauty,Jaipur,5,11075.28,10.0,49838.76,13040.89,New,UPI,3.0
+ORD11164,2025-04-12,Monitor,Electronics,Delhi,6,6161.79,5.0,35122.2,6555.41,Returning,Debit Card,5.0
+ORD11165,2025-09-29,Monitor,Electronics,Pune,5,5345.12,15.0,22716.76,3237.92,Returning,UPI,3.1
+ORD11166,2025-02-06,Dumbbells,Sports,Delhi,3,3378.99,0.0,10136.97,3165.3,New,Debit Card,4.5
+ORD11167,2025-09-20,Sunscreen,Beauty,Bengaluru,5,7956.98,15.0,33817.16,7205.84,Returning,Debit Card,4.2
+ORD11168,2025-08-10,Lamp,Home,Jaipur,6,6900.29,5.0,39331.65,15144.9,New,Credit Card,4.5
+ORD11169,2025-03-12,Shampoo,Beauty,Jaipur,3,2689.99,10.0,7262.97,1987.13,Returning,Net Banking,5.0
+ORD11170,2025-01-25,Keyboard,Electronics,Jaipur,7,8556.54,15.0,50911.41,22543.8,Returning,Credit Card,4.4
+ORD11171,2025-09-30,Sneakers,Clothing,Mumbai,7,7782.43,5.0,51753.16,14685.6,Returning,UPI,3.6
+ORD11172,2025-03-30,Perfume,Beauty,Chennai,6,4858.41,0.0,29150.46,7871.76,Returning,Credit Card,4.9
+ORD11173,2025-07-01,Sneakers,Clothing,Delhi,7,202.15,10.0,1273.54,264.01,New,Cash,3.5
+ORD11174,2025-01-23,Moisturizer,Beauty,Ahmedabad,3,5441.99,25.0,12244.48,2885.66,New,UPI,4.1
+ORD11175,2025-12-18,Cookware Set,Home,Mumbai,1,221.79,25.0,166.34,55.18,Returning,Debit Card,3.0
+ORD11176,2025-07-20,Shampoo,Beauty,Jaipur,4,1038.73,0.0,4154.92,1861.86,Returning,Debit Card,3.2
+ORD11177,2025-12-07,Sneakers,Clothing,Mumbai,6,5252.73,15.0,26788.92,11034.08,Returning,Net Banking,4.0
+ORD11178,2025-02-28,Hoodie,Clothing,Kolkata,6,1120.75,5.0,6388.28,823.39,New,UPI,4.3
+ORD11179,2025-03-17,Webcam,Electronics,Jaipur,3,3416.64,0.0,10249.92,1492.7,Returning,UPI,2.6
+ORD11180,2025-08-11,Headphones,Electronics,Jaipur,3,7917.57,15.0,20189.8,6919.43,Returning,Debit Card,4.4
+ORD11181,2025-08-09,Perfume,Beauty,Chennai,4,3807.09,10.0,13705.52,4996.74,New,UPI,3.3
+ORD11182,2025-10-16,Monitor,Electronics,Bengaluru,6,11972.14,10.0,64649.56,19781.64,Returning,Cash,5.0
+ORD11183,2025-12-05,Keyboard,Electronics,Mumbai,1,11008.18,20.0,8806.54,1957.87,Returning,Credit Card,3.7
+ORD11184,2025-10-27,Keyboard,Electronics,Chennai,3,7085.92,5.0,20194.87,6709.68,Returning,Debit Card,3.1
+ORD11185,2025-02-21,Monitor,Electronics,Chennai,2,11608.32,15.0,19734.14,8442.13,Returning,UPI,4.1
+ORD11186,2025-04-23,Moisturizer,Beauty,Mumbai,6,10436.0,5.0,59485.2,18861.43,New,Cash,3.3
+ORD11187,2025-11-30,Jacket,Clothing,Bengaluru,4,3928.95,0.0,15715.8,5720.64,Returning,Debit Card,5.0
+ORD11188,2025-07-20,Running Shoes,Sports,Jaipur,1,9032.72,5.0,8581.08,2941.36,Returning,UPI,4.0
+ORD11189,2025-11-13,Monitor,Electronics,Mumbai,2,1771.46,25.0,2657.19,1052.84,Returning,Credit Card,
+ORD11190,2025-07-25,Cookware Set,Home,Bengaluru,1,8261.93,10.0,7435.74,1729.43,New,UPI,4.5
+ORD11191,2025-01-19,T-Shirt,Clothing,Delhi,4,5969.32,0.0,23877.28,6595.19,New,UPI,3.2
+ORD11192,2025-06-22,Jeans,Clothing,Ahmedabad,7,349.39,15.0,2078.87,749.67,Returning,Cash,3.0
+ORD11193,2025-10-29,Water Bottle,Sports,Ahmedabad,4,3399.62,25.0,10198.86,2725.39,New,Debit Card,4.3
+ORD11194,2025-08-28,Football,Sports,Mumbai,7,11471.28,20.0,64239.17,18462.75,New,Net Banking,3.1
+ORD11195,2025-02-18,Dumbbells,Sports,Pune,6,3892.6,10.0,21020.04,3937.65,Returning,Credit Card,3.1
+ORD11196,2025-03-18,Keyboard,Electronics,Delhi,7,2300.24,5.0,15296.6,2057.78,Returning,Cash,4.7
+ORD11197,2025-11-08,Keyboard,Electronics,Bengaluru,3,2372.25,10.0,6405.08,2606.09,New,Cash,4.4
+ORD11198,2025-12-24,Desk,Home,Jaipur,7,5828.68,20.0,32640.61,5167.29,Returning,Cash,3.0
+ORD11199,2025-10-02,Jeans,Clothing,Pune,2,10135.39,20.0,16216.62,3525.77,Returning,Net Banking,3.5
+ORD11200,2025-02-05,Shampoo,Beauty,Bengaluru,4,9132.32,20.0,29223.42,6471.74,Returning,Cash,3.3

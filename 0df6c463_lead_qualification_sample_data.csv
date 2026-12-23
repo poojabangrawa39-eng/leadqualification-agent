@@ -1,0 +1,61 @@
+lead_id,name,phone,email,source,budget,timeline,calls,messages,website_visits,demo_booked,interest,last_activity_days,lead_status
+L001,Rahul Sharma,9000000001,rahul.sharma@example.com,Google,18000,Immediate,5,10,8,Yes,"Ready to join this week, asked for payment link",1,Hot
+L002,Priya Verma,9000000002,priya.verma@example.com,Website,22000,Today,6,12,11,Yes,"Very interested, wants admission confirmation",0,Hot
+L003,Aman Gupta,9000000003,aman.gupta@example.com,Referral,25000,This week,4,9,7,Yes,"Requested callback and fee details, positive response",1,Hot
+L004,Neha Jain,9000000004,neha.jain@example.com,Landing Page,16000,Immediate,3,8,6,Yes,Interested and ready for demo today,2,Hot
+L005,Vikas Singh,9000000005,vikas.singh@example.com,Direct,20000,Now,5,7,9,Yes,Wants to start as soon as possible,1,Hot
+L006,Simran Kaur,9000000006,simran.kaur@example.com,Google,15000,This week,4,6,5,Yes,Asked for final discount and joining process,2,Hot
+L007,Karan Mehta,9000000007,karan.mehta@example.com,Website,30000,Immediate,7,14,12,Yes,"High budget, confirmed meeting booked",0,Hot
+L008,Anjali Yadav,9000000008,anjali.yadav@example.com,Referral,17000,Today,3,7,6,Yes,"Positive, asked to reserve seat",1,Hot
+L009,Rohit Saini,9000000009,rohit.saini@example.com,Inbound Form,21000,This week,5,11,8,Yes,"Needs course urgently, ready to pay",2,Hot
+L010,Megha Joshi,9000000010,megha.joshi@example.com,Google,24000,Immediate,6,10,10,Yes,Requested invoice and onboarding details,1,Hot
+L011,Amit Patel,9000000011,amit.patel@example.com,Instagram,9000,This month,2,4,3,No,"Asked for details, needs time to decide",5,Warm
+L012,Sneha Agarwal,9000000012,sneha.agarwal@example.com,Facebook,12000,Soon,2,3,2,No,Interested but budget discussion pending,6,Warm
+L013,Manish Kumar,9000000013,manish.kumar@example.com,LinkedIn,10000,15 days,1,5,2,No,Wants syllabus and placement support details,4,Warm
+L014,Pooja Bansal,9000000014,pooja.bansal@example.com,YouTube,8000,This month,2,2,1,No,Asked for weekend batch information,7,Warm
+L015,Deepak Choudhary,9000000015,deepak.choudhary@example.com,Campaign,11000,2 weeks,1,3,2,No,Interested but comparing with other options,8,Warm
+L016,Riya Saxena,9000000016,riya.saxena@example.com,Instagram,14000,This month,3,4,3,No,Needs parent discussion before joining,5,Warm
+L017,Harsh Tiwari,9000000017,harsh.tiwari@example.com,Facebook,7000,Soon,1,2,1,No,Asked for EMI or discount option,9,Warm
+L018,Isha Kapoor,9000000018,isha.kapoor@example.com,LinkedIn,13000,15 days,2,5,4,No,Positive but requested follow-up next week,6,Warm
+L019,Nikhil Jain,9000000019,nikhil.jain@example.com,YouTube,9500,This month,1,3,2,No,Interested in demo recording,10,Warm
+L020,Tanvi Sharma,9000000020,tanvi.sharma@example.com,Campaign,12500,Soon,2,4,3,No,Asked for trainer profile and batch timing,5,Warm
+L021,Suresh Verma,9000000021,suresh.verma@example.com,Facebook,0,Later,0,0,0,No,Not interested,45,Cold
+L022,Kavita Singh,9000000022,kavita.singh@example.com,Instagram,0,After 6 months,0,1,0,No,No need right now,60,Cold
+L023,Rajesh Meena,9000000023,rajesh.meena@example.com,Campaign,3000,Future,0,0,0,No,Budget not available,35,Cold
+L024,Komal Gupta,9000000024,komal.gupta@example.com,Facebook,0,Later,0,0,0,No,Wrong number,50,Cold
+L025,Arjun Malhotra,9000000025,arjun.malhotra@example.com,Instagram,2000,After 3 months,0,1,0,No,Not required currently,42,Cold
+L026,Seema Rathore,9000000026,seema.rathore@example.com,YouTube,0,Future,0,0,1,No,"Will think later, no clear interest",55,Cold
+L027,Gaurav Bhatia,9000000027,gaurav.bhatia@example.com,Facebook,0,Later,1,0,0,No,Do not call again,38,Cold
+L028,Preeti Mehta,9000000028,preeti.mehta@example.com,Campaign,4000,After 6 months,0,0,0,No,"Low priority, no budget",70,Cold
+L029,Lokesh Soni,9000000029,lokesh.soni@example.com,Instagram,0,Later,0,0,0,No,No response after multiple attempts,32,Cold
+L030,Bhavna Jain,9000000030,bhavna.jain@example.com,Facebook,1000,Future,0,1,0,No,Not interested in course,48,Cold
+L031,Yash Rajput,9000000031,yash.rajput@example.com,Google,19000,This week,4,8,6,Yes,Asked for demo and payment details,2,Hot
+L032,Mansi Khanna,9000000032,mansi.khanna@example.com,Website,23000,Today,5,9,7,Yes,"Confirmed callback, wants to enroll",1,Hot
+L033,Devansh Trivedi,9000000033,devansh.trivedi@example.com,Referral,17500,Immediate,3,6,5,Yes,"Positive response, joining this week",2,Hot
+L034,Sakshi Rawat,9000000034,sakshi.rawat@example.com,LinkedIn,11500,This month,2,3,2,No,Needs more details before final decision,6,Warm
+L035,Mohit Bhandari,9000000035,mohit.bhandari@example.com,Instagram,8500,Soon,1,2,2,No,Interested but budget is low,9,Warm
+L036,Aarav Nair,9000000036,aarav.nair@example.com,YouTube,10000,15 days,2,3,1,No,Asked for course curriculum,7,Warm
+L037,Ritika Goyal,9000000037,ritika.goyal@example.com,Google,26000,Immediate,6,13,9,Yes,"Ready to join, requested payment process",0,Hot
+L038,Om Prakash,9000000038,om.prakash@example.com,Facebook,0,Later,0,0,0,No,Not interested,44,Cold
+L039,Kritika Jain,9000000039,kritika.jain@example.com,Campaign,9000,This month,1,2,1,No,Asked for fees and batch schedule,11,Warm
+L040,Ankit Rana,9000000040,ankit.rana@example.com,Website,18000,This week,4,7,6,Yes,"Demo booked, highly interested",2,Hot
+L041,Shreya Nigam,9000000041,shreya.nigam@example.com,Google,15500,Soon,2,5,4,No,Interested and wants follow-up,4,Warm
+L042,Farhan Khan,9000000042,farhan.khan@example.com,Referral,21000,Immediate,5,9,8,Yes,"Confirmed demo, ready for enrollment",1,Hot
+L043,Divya Sharma,9000000043,divya.sharma@example.com,Instagram,7000,After 3 months,1,1,0,No,"Need time, not ready now",24,Cold
+L044,Ramesh Patel,9000000044,ramesh.patel@example.com,Facebook,0,Future,0,0,0,No,No need,52,Cold
+L045,Nitin Yadav,9000000045,nitin.yadav@example.com,YouTube,12000,This month,2,3,2,No,Interested but asked for discount,8,Warm
+L046,Akash Verma,9000000046,akash.verma@example.com,Google,20000,Immediate,5,10,9,Yes,Ready to join and asked for payment link,1,
+L047,Pallavi Gupta,9000000047,pallavi.gupta@example.com,Instagram,8000,This month,2,3,2,No,Asked for syllabus and fees,6,
+L048,Ravi Saini,9000000048,ravi.saini@example.com,Facebook,0,Later,0,0,0,No,Not interested,40,
+L049,Muskan Jain,9000000049,muskan.jain@example.com,Website,24000,Today,6,11,10,Yes,Wants admission confirmation today,0,
+L050,Abhishek Tiwari,9000000050,abhishek.tiwari@example.com,Campaign,5000,After 6 months,0,1,0,No,"Budget not ready, future plan",60,
+L051,Sonal Meena,9000000051,sonal.meena@example.com,Referral,16000,This week,3,6,5,Yes,"Positive, wants demo class",2,
+L052,Rohan Kapoor,9000000052,rohan.kapoor@example.com,LinkedIn,11500,Soon,1,4,2,No,Needs placement support details,5,
+L053,Payal Bansal,9000000053,payal.bansal@example.com,Facebook,0,Future,0,0,0,No,Wrong number,45,
+L054,Chirag Joshi,9000000054,chirag.joshi@example.com,Google,28000,Immediate,7,14,12,Yes,High budget and meeting booked,1,
+L055,Nisha Sharma,9000000055,nisha.sharma@example.com,YouTube,9500,This month,1,3,2,No,Interested but comparing options,9,
+L056,Aditya Jain,9000000056,aditya.jain@example.com,Website,19000,Now,4,8,7,Yes,Asked for invoice and onboarding,1,
+L057,Swati Raj,9000000057,swati.raj@example.com,Instagram,3000,Later,0,0,0,No,Not required currently,35,
+L058,Kunal Garg,9000000058,kunal.garg@example.com,Referral,14000,15 days,2,5,3,No,Positive but needs family discussion,6,
+L059,Meenal Saxena,9000000059,meenal.saxena@example.com,Campaign,0,Future,0,1,0,No,No response and no budget,50,
+L060,Himanshu Rao,9000000060,himanshu.rao@example.com,Landing Page,22000,This week,5,9,8,Yes,Demo booked and ready to pay,2,
